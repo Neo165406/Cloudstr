@@ -8,8 +8,19 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <section id="admin-auth" style="max-width:420px;margin:10vh auto;padding:2rem;border:1px solid #ddd;border-radius:12px;background:#fff;">
+    <h1 style="margin-top:0;">Admin sign in</h1>
+    <p id="admin-auth-message" role="status">Sign in with the authorized administrator account.</p>
+    <form id="admin-login-form">
+      <label for="admin-email">Email</label>
+      <input id="admin-email" type="email" autocomplete="username" required style="display:block;width:100%;margin:.4rem 0 1rem;padding:.8rem;">
+      <label for="admin-password">Password</label>
+      <input id="admin-password" type="password" autocomplete="current-password" required style="display:block;width:100%;margin:.4rem 0 1rem;padding:.8rem;">
+      <button class="btn btn-primary btn-block" type="submit">Sign in</button>
+    </form>
+  </section>
   <div id="page-loader"><div class="loader-ring"></div></div>
-  <div class="admin-shell">
+  <div class="admin-shell" id="admin-shell" style="display:none;">
     <aside class="admin-sidebar">
       <a href="index.html" class="logo logo-image" aria-label="CLOUDSTR home"><img src="assets/cloudstr-logo.svg" alt="CLOUDSTR" /></a>
       <nav class="admin-nav">
@@ -20,7 +31,7 @@
     </aside>
     <div class="admin-main">
       <div class="admin-topbar">
-        <div><h1>Dashboard</h1></div>
+        <div><h1>Dashboard</h1></div><button class="btn btn-ghost" id="admin-signout-btn" type="button">Sign out</button>
         <button class="btn btn-primary" id="add-product-btn">Add product</button>
       </div>
       <div class="stat-cards">
@@ -88,6 +99,7 @@
   <div id="toast-region" aria-live="polite"></div>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-analytics-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
   <script src="js/firebase-config.js"></script>
   <script src="js/products.js"></script>
   <script src="js/card-motion.js"></script>
