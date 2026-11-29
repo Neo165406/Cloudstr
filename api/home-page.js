@@ -91,7 +91,12 @@ module.exports = async function handler(req, res) {
       ])}`);
     }
   } catch (error) {
-    console.error('home-page SEO fallback', error);
+    console.error('Homepage inventory fetch failed:', error);
+    res.setHeader('Cache-Control', 'no-store');
+    res.setHeader('Retry-After', '120');
+    res.setHeader('X-Robots-Tag', 'noindex, nofollow');
+    res.status(503).send('Storefront temporarily unavailable. Please try again shortly.');
+    return;
   }
   seo.sendHtml(res, html);
 };
