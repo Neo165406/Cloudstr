@@ -32,17 +32,72 @@ function persistProducts() {
   return true;
 }
 
+const CLOUDSTR_ADMIN_UID = "z8o3VpeObWhV8QQyHDoViPZLyRB2";
+
+function setAdminAuthMessage(message, isError = false) {
+  const el = document.getElementById("admin-auth-message");
+  if (el) {
+    el.textContent = message;
+    el.style.color = isError ? "#b42318" : "";
+  }
+}
+
 document.addEventListener("DOMContentLoaded", () => {
-  adminProducts = getAllProducts();
-  renderStatCards();
-  renderAdminTable();
-  bindAdminUI();
-  document.getElementById("add-image-btn")?.addEventListener("click", () => addImageInput());
-  document.getElementById("add-spec-btn")?.addEventListener("click", () => addSpecInput());
-  document.addEventListener("cloudstr-products-updated", () => {
+  const authPanel = document.getElementById("admin-auth");
+  const adminShell = document.getElementById("admin-shell");
+  const loginForm = document.getElementById("admin-login-form");
+  const auth = window.firebase && window.firebase.auth ? window.firebase.auth() : null;
+
+  if (!auth) {
+    setAdminAuthMessage("Firebase Authentication could not initialize. Reload and try again.", true);
+    return;
+  }
+
+  loginForm?.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    const email = document.getElementById("admin-email").value.trim();
+    const password = document.getElementById("admin-password").value;
+    const submit = loginForm.querySelector('button[type="submit"]');
+    submit.disabled = true;
+    setAdminAuthMessage("Signing in…");
+    try {
+      const credential = await auth.signInWithEmailAndPassword(email, password);
+      if (credential.user.uid !== CLOUDSTR_ADMIN_UID) {
+        await auth.signOut();
+        setAdminAuthMessage("This account is not authorized to access the admin dashboard.", true);
+      }
+    } catch (error) {
+      setAdminAuthMessage(error.code === "auth/operation-not-allowed"
+        ? "Email/Password sign-in is disabled in Firebase Authentication. Enable it in Sign-in method."
+        : "Sign-in failed. Check your email and password, then try again.", true);
+    } finally {
+      submit.disabled = false;
+    }
+  });
+
+  document.getElementById("admin-signout-btn")?.addEventListener("click", () => auth.signOut());
+
+  auth.onAuthStateChanged((user) => {
+    if (!user || user.uid !== CLOUDSTR_ADMIN_UID) {
+      if (user && user.uid !== CLOUDSTR_ADMIN_UID) auth.signOut();
+      authPanel.style.display = "block";
+      adminShell.style.display = "none";
+      return;
+    }
+
+    authPanel.style.display = "none";
+    adminShell.style.display = "flex";
     adminProducts = getAllProducts();
     renderStatCards();
     renderAdminTable();
+    bindAdminUI();
+    document.getElementById("add-image-btn")?.addEventListener("click", () => addImageInput());
+    document.getElementById("add-spec-btn")?.addEventListener("click", () => addSpecInput());
+    document.addEventListener("cloudstr-products-updated", () => {
+      adminProducts = getAllProducts();
+      renderStatCards();
+      renderAdminTable();
+    });
   });
 });
 
