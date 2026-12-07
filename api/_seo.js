@@ -1,11 +1,14 @@
 // Shared SEO helpers for cloudStr. Public Firestore read, same as the storefront.
 const fs = require('fs');
 const path = require('path');
+const B = require('../js/site-config.js');
 
 const SITE = 'https://cloudstr.vercel.app';
 const FIREBASE_API_KEY = 'AIzaSyCPBaDHqdv5a-MjQvj18My4-i5-zFK_CWk';
 const PROJECT_ID = 'cloudstr-27fdc';
 const OG_IMAGE = `${SITE}/assets/cloudstr-og.svg`;
+const STORE_ID = `${SITE}/#store`;
+const WEBSITE_ID = `${SITE}/#website`;
 
 const CATEGORIES = {
   disposables: {
@@ -96,7 +99,7 @@ const SHOP_SEO = {
   faq: [
     ['Where can I buy a vape in Bangladesh?', 'cloudStr lists disposables, pod devices, nic salts, coils and freebase e-liquid with prices in BDT.'],
     ['Can I pay cash on delivery?', 'Yes. Checkout is cash on delivery.'],
-    ['Do you deliver nationwide?', 'The storefront offers nationwide delivery. Confirm your area on WhatsApp at 01870034368.']
+    ['Do you deliver nationwide?', `The storefront offers nationwide delivery. Confirm your area on WhatsApp at ${B.phoneDisplay}.`]
   ]
 };
 
@@ -185,16 +188,22 @@ function applyHead(html, seo) {
   html = upsertTag(html, /<meta\s+name="robots"\s+content="[^"]*"\s*\/?>/i, `<meta name="robots" content="${esc(robots)}">`);
   html = upsertTag(html, /<link\s+rel="canonical"\s+href="[^"]*"\s*\/?>/i, `<link rel="canonical" href="${esc(url)}">`);
   html = upsertTag(html, /<meta\s+property="og:type"\s+content="[^"]*"\s*\/?>/i, `<meta property="og:type" content="${esc(seo.type || 'website')}">`);
-  html = upsertTag(html, /<meta\s+property="og:site_name"\s+content="[^"]*"\s*\/?>/i, '<meta property="og:site_name" content="cloudStr">');
+  html = upsertTag(html, /<meta\s+property="og:site_name"\s+content="[^"]*"\s*\/?>/i, `<meta property="og:site_name" content="${esc(B.brand)}">`);
   html = upsertTag(html, /<meta\s+property="og:title"\s+content="[^"]*"\s*\/?>/i, `<meta property="og:title" content="${title}">`);
   html = upsertTag(html, /<meta\s+property="og:description"\s+content="[^"]*"\s*\/?>/i, `<meta property="og:description" content="${description}">`);
   html = upsertTag(html, /<meta\s+property="og:url"\s+content="[^"]*"\s*\/?>/i, `<meta property="og:url" content="${esc(url)}">`);
   html = upsertTag(html, /<meta\s+property="og:image"\s+content="[^"]*"\s*\/?>/i, `<meta property="og:image" content="${esc(image)}">`);
-  html = upsertTag(html, /<meta\s+property="og:image:alt"\s+content="[^"]*"\s*\/?>/i, `<meta property="og:image:alt" content="${esc(seo.imageAlt || 'cloudStr vape storefront')}">`);
+  html = upsertTag(html, /<meta\s+property="og:image:alt"\s+content="[^"]*"\s*\/?>/i, `<meta property="og:image:alt" content="${esc(seo.imageAlt || 'cloudStr vape store Bangladesh')}">`);
+  html = upsertTag(html, /<meta\s+property="og:locale"\s+content="[^"]*"\s*\/?>/i, '<meta property="og:locale" content="en_BD">');
   html = upsertTag(html, /<meta\s+name="twitter:card"\s+content="[^"]*"\s*\/?>/i, '<meta name="twitter:card" content="summary_large_image">');
   html = upsertTag(html, /<meta\s+name="twitter:title"\s+content="[^"]*"\s*\/?>/i, `<meta name="twitter:title" content="${title}">`);
   html = upsertTag(html, /<meta\s+name="twitter:description"\s+content="[^"]*"\s*\/?>/i, `<meta name="twitter:description" content="${description}">`);
   html = upsertTag(html, /<meta\s+name="twitter:image"\s+content="[^"]*"\s*\/?>/i, `<meta name="twitter:image" content="${esc(image)}">`);
+  html = upsertTag(html, /<meta\s+name="theme-color"\s+content="[^"]*"\s*\/?>/i, '<meta name="theme-color" content="#0b0b0d">');
+  html = upsertTag(html, /<meta\s+name="format-detection"\s+content="[^"]*"\s*\/?>/i, '<meta name="format-detection" content="telephone=no">');
+  if (!html.includes('rel="preconnect" href="https://firestore.googleapis.com"')) {
+    html = html.replace('</head>', '  <link rel="preconnect" href="https://firestore.googleapis.com" crossorigin>\n  <link rel="preconnect" href="https://www.gstatic.com" crossorigin>\n</head>');
+  }
   if (!html.includes('<base href="/">')) {
     html = html.replace('<head>', '<head>\n  <base href="/">');
   }
@@ -237,15 +246,71 @@ function breadcrumbSchema(crumbs) {
   };
 }
 
+// Real-business Store entity. Only fields holding genuine data are emitted,
+// so Google never receives an invented address, inbox or registration.
 function orgSchema() {
-  return {
-    '@type': 'OnlineStore',
-    name: 'cloudStr',
+  const store = {
+    '@type': 'Store',
+    '@id': STORE_ID,
+    name: B.brand,
     url: SITE + '/',
-    telephone: '+8801870034368',
     image: OG_IMAGE,
-    areaServed: 'BD',
-    currenciesAccepted: 'BDT'
+    logo: `${SITE}/assets/cloudstr-logo.svg`,
+    telephone: B.phone,
+    currenciesAccepted: B.currency,
+    paymentAccepted: 'Cash on Delivery',
+    areaServed: { '@type': 'Country', name: B.countryName },
+    knowsLanguage: ['en', 'bn']
+  };
+  if (B.legalName) store.legalName = B.legalName;
+  if (B.hasEmail()) store.email = B.email;
+  if (B.hasAddress()) {
+    store.address = {
+      '@type': 'PostalAddress',
+      streetAddress: B.street,
+      addressLocality: B.locality,
+      addressRegion: B.region,
+      addressCountry: B.country
+    };
+    if (B.postalCode) store.address.postalCode = B.postalCode;
+  }
+  if (B.hasGeo()) {
+    store.geo = { '@type': 'GeoCoordinates', latitude: B.lat, longitude: B.lng };
+  }
+  if (B.opens && B.closes) {
+    store.openingHoursSpecification = [{
+      '@type': 'OpeningHoursSpecification',
+      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+      opens: B.opens,
+      closes: B.closes
+    }];
+  }
+  const sameAs = B.socialList();
+  if (sameAs.length) store.sameAs = sameAs;
+  store.contactPoint = [{
+    '@type': 'ContactPoint',
+    telephone: B.phone,
+    contactType: 'customer service',
+    areaServed: B.country,
+    availableLanguage: ['en', 'bn']
+  }];
+  return store;
+}
+
+function websiteSchema(description) {
+  return {
+    '@type': 'WebSite',
+    '@id': WEBSITE_ID,
+    name: B.brand,
+    url: SITE + '/',
+    description: description || SHOP_SEO.desc,
+    inLanguage: 'en',
+    publisher: { '@id': STORE_ID },
+    potentialAction: {
+      '@type': 'SearchAction',
+      target: `${SITE}/shop?q={search_term_string}`,
+      'query-input': 'required name=search_term_string'
+    }
   };
 }
 
@@ -260,6 +325,8 @@ function categoryByKey(key) {
 }
 
 module.exports = {
-  SITE, CATEGORIES, SHOP_SEO, esc, clip, fetchAllProducts, readTemplate,
-  applyHead, faqHtml, faqSchema, breadcrumbSchema, orgSchema, sendHtml, categoryByKey, OG_IMAGE
+  SITE, CATEGORIES, SHOP_SEO, BUSINESS: B, STORE_ID, WEBSITE_ID,
+  esc, clip, fetchAllProducts, readTemplate,
+  applyHead, faqHtml, faqSchema, breadcrumbSchema, orgSchema, websiteSchema,
+  sendHtml, categoryByKey, OG_IMAGE
 };
