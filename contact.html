@@ -3,10 +3,22 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact cloudStr | Vape Shop Support in Dhaka</title>
-  <meta name="description" content="Contact cloudStr about vape devices, pods and e-liquid in Bangladesh. Call 01870034368, support 12 pm to 10 pm. Adults 18+ only.">
-<link rel="canonical" href="https://cloudstr.vercel.app/contact">
+  <title>Contact cloudStr | Vape Shop Support in Bangladesh</title>
+  <meta name="description" content="Contact cloudStr in Bangladesh. Hotline 01870034368, WhatsApp support 12pm–10pm daily, order help and nationwide cash on delivery. Adults 18+ only.">
+  <meta name="theme-color" content="#0b0b0d">
+  <link rel="canonical" href="https://cloudstr.vercel.app/contact">
+  <link rel="icon" type="image/svg+xml" href="https://cloudstr.vercel.app/assets/cloudstr-logo.svg">
   <link rel="stylesheet" href="css/style.css">
+  <style>
+    [hidden]{display:none !important;}
+    .contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem;margin-bottom:2rem;}
+    .contact-card{background:var(--card,rgba(255,255,255,.04));border:1px solid var(--line,rgba(255,255,255,.1));border-radius:16px;padding:1.4rem;}
+    .contact-card h3{margin:.2rem 0 .5rem;font-size:1.05rem;}
+    .contact-card p{margin:0 0 1rem;font-size:.9rem;color:var(--muted);}
+    .contact-val{font-size:1.15rem;font-weight:700;margin-bottom:1rem;word-break:break-word;}
+    .contact-actions{display:flex;gap:.5rem;flex-wrap:wrap;}
+    .contact-meta{font-size:.78rem;color:var(--muted);margin-top:.9rem;}
+  </style>
 </head>
 <body>
   <div id="age-gate" role="dialog" aria-modal="true" aria-labelledby="age-gate-title">
@@ -18,7 +30,7 @@
         <button class="btn btn-ghost" id="age-exit">Exit</button>
         <button class="btn btn-primary" id="age-enter">Yes, I'm 18+</button>
       </div>
-      <p class="age-fine">Nicotine products are for adults only and are addictive. This is a UI prototype — no real payment is processed even though the cart and checkout flow work end to end.</p>
+      <p class="age-fine" data-site="ageFine">Nicotine products are for adults 18 and older and are addictive. By entering you confirm you meet the minimum age. Cash on delivery across Bangladesh.</p>
     </div>
   </div>
 
@@ -26,11 +38,11 @@
 
   <div class="hotline-bar">
     <div class="wrap">
-      <a href="tel:+8801870034368">
+      <a data-site="phone-link" href="tel:+8801870034368">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L7.9 9.9a16 16 0 0 0 6 6l1.4-1.4a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2.1z"/></svg>
-        Hotline: 01870034368
+        Hotline: <span data-site="phoneDisplay">01870034368</span>
       </a>
-      <span class="hotline-guarantee">100% Authentic Guaranteed</span>
+      <span class="hotline-guarantee">Cash on Delivery Nationwide</span>
     </div>
   </div>
 
@@ -44,12 +56,12 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
         </button>
       </div>
-      <a href="index.html" class="logo logo-image" aria-label="CLOUDSTR home"><img src="assets/cloudstr-logo.svg" alt="CLOUDSTR" /></a>
+      <a href="/" class="logo logo-image" aria-label="cloudStr home"><img src="assets/cloudstr-logo.svg" alt="cloudStr vape store Bangladesh" width="160" height="40" /></a>
       <div class="nav-right">
-        <a href="account.html" class="icon-btn" aria-label="My account">
+        <a href="/account.html" class="icon-btn" aria-label="My account">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
         </a>
-        <a href="cart.html" class="icon-btn" aria-label="Cart">
+        <a href="/cart.html" class="icon-btn" aria-label="Cart">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3h2l2.4 12.4a2 2 0 0 0 2 1.6h7.2a2 2 0 0 0 2-1.6L21 8H6"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
           <span class="count-badge" id="cart-count" style="display:none;">0</span>
         </a>
@@ -66,66 +78,18 @@
       </button>
     </div>
     <div class="drawer-body">
-      <a href="index.html" class="drawer-link ">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>
-        Home
-      </a>
-      <a href="shop.html?filter=new" class="drawer-link">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.4-1.5-2-1.5-3.5A2.5 2.5 0 0 1 12 6c3 0 5 3 5 6a5 5 0 0 1-8.5 3.5z"/></svg>
-        New Arrivals
-      </a>
-
-      <div class="drawer-group">
-        <button class="drawer-group-head" type="button">
-          Disposables
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
-        </button>
-        <div class="drawer-group-body">
-          <a href="shop.html?category=disposables">All Disposables</a>
-          <a href="shop.html?category=disposables&amp;sort=new">Newest Disposables</a>
-        </div>
-      </div>
-
-      <div class="drawer-group">
-        <button class="drawer-group-head" type="button">
-          Nic Salts
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
-        </button>
-        <div class="drawer-group-body">
-          <a href="shop.html?category=nic-salts">All Nic Salts</a>
-          <a href="shop.html?category=nic-salts&amp;sort=new">Newest Nic Salts</a>
-        </div>
-      </div>
-
-      <a href="shop.html?category=pod-devices" class="drawer-link">Pod Devices</a>
-      <a href="shop.html?category=podmod-devices" class="drawer-link">Podmod Devices</a>
-
-      <div class="drawer-group">
-        <button class="drawer-group-head" type="button">
-          Coils &amp; Cartridges
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
-        </button>
-        <div class="drawer-group-body">
-          <a href="shop.html?category=coils-cartridges">All Coils &amp; Cartridges</a>
-        </div>
-      </div>
-
-      <a href="shop.html?category=freebase-eliquid" class="drawer-link">Freebase E-liquid</a>
-
-      <a href="track-order.html" class="drawer-link">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
-        Track Order
-      </a>
-
+      <a href="/" class="drawer-link">Home</a>
+      <a href="/shop?filter=new" class="drawer-link">New Arrivals</a>
+      <a href="/disposables" class="drawer-link">Disposables</a>
+      <a href="/nic-salts" class="drawer-link">Nic Salts</a>
+      <a href="/pod-devices" class="drawer-link">Pod Devices</a>
+      <a href="/podmod-devices" class="drawer-link">Podmod Devices</a>
+      <a href="/coils" class="drawer-link">Coils &amp; Cartridges</a>
+      <a href="/e-liquid" class="drawer-link">Freebase E-liquid</a>
+      <a href="/track-order" class="drawer-link">Track Order</a>
       <div class="drawer-contact">
-        <a href="tel:+8801870034368">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L7.9 9.9a16 16 0 0 0 6 6l1.4-1.4a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2.1z"/></svg>
-          01870034368
-        </a>
-        <a href="contact.html">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-          Store Location &amp; Hours
-        </a>
+        <a data-site="phone-link" href="tel:+8801870034368"><span data-site="phoneDisplay">01870034368</span></a>
+        <a href="/contact">Store Location &amp; Hours</a>
       </div>
     </div>
   </aside>
@@ -141,89 +105,111 @@
 
   <main class="section">
     <div class="wrap">
-      <h1 style="margin-bottom:0.5rem;">Contact Us</h1>
-      <p class="lede" style="margin-bottom:1.75rem;">Prototype form — messages aren't sent anywhere in this concept build.</p>
+      <h1 style="margin-bottom:0.4rem;">Contact cloudStr</h1>
+      <p class="lede" style="margin-bottom:1.5rem;">Questions about price, stock or delivery? Message us on WhatsApp or call the hotline. Support is open <span data-site="hours">12 pm – 10 pm, every day</span>. Adults 18+ only.</p>
 
-      <div class="checkout-layout">
-        <form id="contact-form" novalidate>
-          <div class="form-group"><label for="name">Full name</label><input type="text" id="name" name="name" required placeholder="Jordan Avery"></div>
-          <div class="form-group"><label for="email">Email address</label><input type="email" id="email" name="email" required placeholder="you@example.com"></div>
-          <div class="form-group"><label for="topic">Topic</label>
-            <select id="topic" name="topic">
-              <option>Order question</option>
-              <option>Product question</option>
-              <option>Store location &amp; hours</option>
-              <option>Site feedback</option>
-            </select>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <span class="badge-pill">Fastest</span>
+          <h3>WhatsApp</h3>
+          <p>Send your district and the product name — we reply with price, stock and a delivery window.</p>
+          <div class="contact-val" data-site="phoneDisplay">01870034368</div>
+          <div class="contact-actions">
+            <a class="btn btn-primary btn-sm" data-site="wa-link" href="https://wa.me/8801870034368" target="_blank" rel="noopener noreferrer">Open chat</a>
           </div>
-          <div class="form-group"><label for="message">Message</label><textarea id="message" name="message" rows="5" required placeholder="How can we help?"></textarea></div>
-          <button type="submit" class="btn btn-primary btn-block">Send message</button>
-        </form>
+          <div class="contact-meta">Replies during support hours</div>
+        </div>
 
-        <aside class="summary-card">
-          <h3 style="margin-bottom:1rem;">Store Info</h3>
-          <div class="footer-contact-row" style="margin-top:0;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Shop 18-21, 4th Floor, Concept Plaza, Dhaka</div>
-          <div class="footer-contact-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>hello@cloudstr.example</div>
-          <div class="footer-contact-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Online support 12 pm – 10 pm</div>
-          <div class="footer-contact-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 9v4"/><path d="M12 17h.01"/><circle cx="12" cy="12" r="10"/></svg>18+ only — nicotine is addictive</div>
-        </aside>
+        <div class="contact-card">
+          <h3>Hotline</h3>
+          <p>Best for an order already placed, an address change, or a delivery running late.</p>
+          <div class="contact-val" data-site="phoneDisplay">01870034368</div>
+          <div class="contact-actions">
+            <a class="btn btn-ghost btn-sm" data-site="phone-link" href="tel:+8801870034368">Call now</a>
+          </div>
+          <div class="contact-meta" data-site="hours">12 pm – 10 pm, every day</div>
+        </div>
+
+        <div class="contact-card">
+          <h3>Order status</h3>
+          <p>Keep your order ID ready. The tracking page shows the latest status any time.</p>
+          <div class="contact-val">Self-service</div>
+          <div class="contact-actions">
+            <a class="btn btn-ghost btn-sm" href="/track-order">Track order</a>
+            <a class="btn btn-ghost btn-sm" href="/shipping">Shipping</a>
+          </div>
+          <div class="contact-meta">Available 24/7</div>
+        </div>
+
+        <div class="contact-card" data-site-row="address" hidden>
+          <h3>Store address</h3>
+          <p>Visit or write to us. Support hours apply to walk-ins as well.</p>
+          <div class="contact-val" data-site="address"></div>
+          <div class="contact-actions">
+            <a class="btn btn-ghost btn-sm" id="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Dhaka%2C+Bangladesh" target="_blank" rel="noopener noreferrer">Open in Maps</a>
+          </div>
+          <div class="contact-meta" data-site="hours">12 pm – 10 pm, every day</div>
+        </div>
+
+        <div class="contact-card" data-site-row="email" hidden>
+          <h3>Email</h3>
+          <p>For returns, faulty items or anything that needs a photo attached.</p>
+          <div class="contact-val"><a data-site="email-link" href="#"><span data-site="email"></span></a></div>
+          <div class="contact-meta">Include your order ID</div>
+        </div>
       </div>
+
+      <section class="seo-faq" aria-label="Questions">
+        <h2>Questions</h2>
+        <details><summary>How do I place an order?</summary><p>Add the product to your cart and complete checkout with your name, phone number and full delivery address. Payment is cash on delivery, so you pay when the parcel arrives. You must be 18 or older.</p></details>
+        <details><summary>Do you deliver outside Dhaka?</summary><p>Yes, nationwide with cash on delivery. Message us your district on WhatsApp to confirm the charge and how long it takes before you order.</p></details>
+        <details><summary>Can I change my address after ordering?</summary><p>Call the hotline as soon as possible with your order ID. Changes are possible while the parcel is still with us; once it is with the courier a redirect may not be possible.</p></details>
+        <details><summary>What if an item arrives faulty?</summary><p>Contact us within 24 hours of delivery with your order ID and a photo or short video of the fault. See the returns page for the full process.</p></details>
+        <details><summary>Is my age checked?</summary><p>Yes. Age confirmation is required to browse and order, and ID may be requested on delivery. We do not sell nicotine products to anyone under 18.</p></details>
+      </section>
     </div>
   </main>
 
   <footer class="site-footer">
     <div class="wrap">
-      <div class="trust-strip reveal">
-        <div class="trust-item">
-          <span class="icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="1" y="3" width="15" height="13"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></span>
-          <div><strong>Fast Delivery</strong><span>We provide fastest delivery</span></div>
-        </div>
-        <div class="trust-item">
-          <span class="icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
-          <div><strong>Online Support</strong><span>12 pm – 10 pm</span></div>
-        </div>
-        <div class="trust-item">
-          <span class="icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 1l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="M7 23l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg></span>
-          <div><strong>Nationwide Delivery</strong><span>Fastest nationwide delivery</span></div>
-        </div>
-        <div class="trust-item">
-          <span class="icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 11.1V12a10 10 0 1 1-5.9-9.1"/><path d="M22 4L12 14.01l-3-3"/></svg></span>
-          <div><strong>Cash on Delivery</strong><span>Pay when your order arrives</span></div>
-        </div>
-      </div>
-
       <div class="footer-brand reveal" style="margin-top:2.5rem;">
-        <a href="index.html" class="logo logo-image" aria-label="CLOUDSTR home"><img src="assets/cloudstr-logo.svg" alt="CLOUDSTR" /></a>
-        <p>cloudStr is a concept vape storefront prototype offering disposables, pod systems, e-liquids, and accessories. We put design and trust first — a UI concept, not a licensed retailer.</p>
+        <a href="/" class="logo logo-image" aria-label="cloudStr home"><img src="assets/cloudstr-logo.svg" alt="cloudStr vape store Bangladesh" width="160" height="40" /></a>
+        <p data-site="brandBlurb">cloudStr is an online vape store in Bangladesh. We list disposable vapes, pod devices, pod mods, nic salts, coils and freebase e-liquid with live BDT prices and stock. Cash on delivery, nationwide. Adults 18+ only.</p>
       </div>
 
       <div class="footer-contact reveal">
         <h4>Contact Us</h4>
-        <div class="footer-contact-row">
+        <div class="footer-contact-row" data-site-row="address" hidden>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-          Shop 18-21, 4th Floor, Concept Plaza, Dhaka (fictional address)
+          <span data-site="address"></span>
         </div>
-        <div class="footer-contact-row">
+        <div class="footer-contact-row" data-site-row="email" hidden>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
-          hello@cloudstr.example
+          <a data-site="email-link" href="#"><span data-site="email"></span></a>
         </div>
         <div class="footer-contact-row">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L7.9 9.9a16 16 0 0 0 6 6l1.4-1.4a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2.1z"/></svg>
-          01870034368
+          <a data-site="phone-link" href="tel:+8801870034368"><span data-site="phoneDisplay">01870034368</span></a>
         </div>
-        <div class="footer-socials">
-          <a href="#" aria-label="Facebook (placeholder)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
-          <a href="#" aria-label="Instagram (placeholder)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
-          <a href="#" aria-label="YouTube (placeholder)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M10 9l5 3-5 3z"/></svg></a>
-          <a href="https://wa.me/8801870034368" class="whatsapp" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.7 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-5-4.3-5.1-4.5-.2-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5s.8 1.9.8 2.1.1.3 0 .5c-.1.2-.2.3-.3.5-.2.2-.3.3-.5.5-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.5 1.6.3.1.5.1.7-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.7-.1s1.8.9 2.1 1c.3.2.5.2.6.3.1.2.1.9-.1 1.6z"/></svg></a>
+        <div class="footer-contact-row">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          <span data-site="hours">12 pm – 10 pm, every day</span>
         </div>
       </div>
 
       <div class="footer-cols reveal">
         <div>
+          <h5>Shop</h5>
+          <a href="/disposables">Disposables</a>
+          <a href="/nic-salts">Nic Salts</a>
+          <a href="/pod-devices">Pod Devices</a>
+          <a href="/coils">Coils &amp; Cartridges</a>
+          <a href="/e-liquid">Freebase E-liquid</a>
+        </div>
+        <div>
           <h5>Help</h5>
-          <a href="contact.html">Contact Us</a>
-          <a href="track-order.html">Track Order</a>
+          <a href="/contact">Contact Us</a>
+          <a href="/track-order">Track Order</a>
           <a href="/shipping">Shipping Policy</a>
           <a href="/returns">Returns</a>
           <a href="/terms">Terms</a>
@@ -231,37 +217,39 @@
         </div>
         <div>
           <h5>My Account</h5>
-          <a href="account.html">Sign In</a>
-          <a href="cart.html">My Cart</a>
-          <a href="shop.html?filter=wishlist">Wishlist</a>
-          <a href="about.html">About Us</a>
+          <a href="/account.html">Sign In</a>
+          <a href="/cart.html">My Cart</a>
+          <a href="/about">About Us</a>
         </div>
       </div>
 
       <div class="footer-bottom">
-        © 2026 cloudStr. Prototype concept — 18+ only. Nicotine is addictive.
+        © <span data-site="year">2026</span> <span data-site="brand">cloudStr</span>. <span data-site="footerBottom">18+ only. Nicotine is an addictive substance.</span>
       </div>
     </div>
   </footer>
 
-  <a href="https://wa.me/8801870034368" class="wa-float" aria-label="Chat on WhatsApp">
+  <a data-site="wa-link" href="https://wa.me/8801870034368" class="wa-float" aria-label="Chat on WhatsApp">
     <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.7 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-5-4.3-5.1-4.5-.2-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5s.8 1.9.8 2.1.1.3 0 .5c-.1.2-.2.3-.3.5-.2.2-.3.3-.5.5-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.5 1.6.3.1.5.1.7-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.7-.1s1.8.9 2.1 1c.3.2.5.2.6.3.1.2.1.9-.1 1.6z"/></svg>
   </a>
 
   <div id="toast-region" aria-live="polite"></div>
+  <script src="js/site-config.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-analytics-compat.js"></script>
   <script src="js/firebase-config.js"></script>
   <script src="js/products.js"></script>
-  <script src="js/card-motion.js"></script>
   <script src="js/cart.js"></script>
   <script src="js/app.js"></script>
   <script>
-    document.getElementById("contact-form").addEventListener("submit", (e) => {
-      e.preventDefault();
-      if (!e.target.checkValidity()) { e.target.reportValidity(); return; }
-      showToast("Message captured locally — this prototype form doesn't send anywhere.");
-      e.target.reset();
+    document.addEventListener("DOMContentLoaded", () => {
+      if (window.CLOUDSTR_SITE) window.CLOUDSTR_SITE.apply(document);
+      const line = window.CLOUDSTR_SITE && window.CLOUDSTR_SITE.addressLine
+        ? window.CLOUDSTR_SITE.addressLine() : "";
+      if (line) {
+        document.getElementById("map-link").href =
+          "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(line);
+      }
     });
   </script>
 </body>
