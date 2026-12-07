@@ -103,6 +103,71 @@ const SHOP_SEO = {
   ]
 };
 
+/* ---------- slugs & clean URLs ---------- */
+
+function slugify(raw) {
+  let text = String(raw == null ? '' : raw).normalize('NFKD');
+  text = text.replace(/[\u0300-\u036f]/g, '');
+  text = text.toLowerCase();
+  text = text.replace(/&/g, ' and ');
+  text = text.replace(/['"’]/g, '');
+  text = text.replace(/[^a-z0-9]+/g, '-');
+  text = text.replace(/^-+|-+$/g, '');
+  if (text.length > 60) {
+    const cut = text.slice(0, 60);
+    const at = cut.lastIndexOf('-');
+    text = (at > 20 ? cut.slice(0, at) : cut).replace(/-+$/g, '');
+  }
+  return text;
+}
+
+function cleanSlug(raw) {
+  let text = String(raw == null ? '' : raw).trim().toLowerCase();
+  try { text = decodeURIComponent(text); } catch (error) {}
+  text = text.replace(/^\/+|\/+$/g, '');
+  if (text.indexOf('product/') === 0) text = text.slice(8);
+  return slugify(text);
+}
+
+function productUrl(product) {
+  return SITE + '/product/' + encodeURIComponent(product.slug);
+}
+
+function findBySlug(products, raw) {
+  const wanted = cleanSlug(raw);
+  if (!wanted) return null;
+  for (let i = 0; i < products.length; i++) {
+    if (products[i].slug === wanted) return products[i];
+  }
+  return null;
+}
+
+/* Every product gets a stable, unique, lowercase slug. An existing slug is
+   preserved so already-indexed URLs never change; only missing or unusable
+   slugs are generated from the name, then from the document id. */
+function assignSlugs(products) {
+  const taken = Object.create(null);
+  const ordered = products.slice().sort((a, b) => String(a.id).localeCompare(String(b.id)));
+  ordered.forEach((product) => {
+    let base = cleanSlug(product.slug);
+    if (!base) base = slugify(product.name);
+    if (!base) base = slugify(product.id);
+    if (!base) base = 'item';
+    let candidate = base;
+    let n = 2;
+    while (taken[candidate]) {
+      const suffix = '-' + n;
+      candidate = base.slice(0, 60 - suffix.length).replace(/-+$/g, '') + suffix;
+      n++;
+    }
+    taken[candidate] = true;
+    product.slug = candidate;
+  });
+  return products;
+}
+
+/* ---------- text ---------- */
+
 function esc(value) {
   return String(value == null ? '' : value)
     .replace(/&/g, '&amp;')
@@ -152,12 +217,11 @@ async function fetchAllProducts() {
       Object.keys(fields).forEach((key) => { product[key] = decodeField(fields[key]); });
       product.id = doc.name.split('/').pop();
       product.updateTime = doc.updateTime || '';
-      if (!product.slug) return;
       products.push(product);
     });
     pageToken = data.nextPageToken || '';
   } while (pageToken);
-  return products;
+  return assignSlugs(products);
 }
 
 function readTemplate(name) {
@@ -327,6 +391,7 @@ function categoryByKey(key) {
 module.exports = {
   SITE, CATEGORIES, SHOP_SEO, BUSINESS: B, STORE_ID, WEBSITE_ID,
   esc, clip, fetchAllProducts, readTemplate,
+  slugify, cleanSlug, assignSlugs, productUrl, findBySlug,
   applyHead, faqHtml, faqSchema, breadcrumbSchema, orgSchema, websiteSchema,
   sendHtml, categoryByKey, OG_IMAGE
 };
