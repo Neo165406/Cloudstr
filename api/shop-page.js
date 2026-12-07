@@ -5,11 +5,15 @@ function cards(products) {
     const price = Number(product.price);
     const priceText = Number.isFinite(price) ? `৳${price.toLocaleString('en-US')}` : '';
     const image = Array.isArray(product.images) && product.images[0] ? product.images[0] : '';
+    const cat = seo.CATEGORIES[product.category];
+    const alt = cat
+      ? `${product.name} ${cat.label} price in Bangladesh`
+      : `${product.name} price in Bangladesh`;
     return `<article class="product-card" data-ssr="1">
       <div class="product-info">
         <h2 class="product-name"><a href="/product/${seo.esc(product.slug)}">${seo.esc(product.name)}</a></h2>
         <p>${priceText}</p>
-        ${image ? `<img src="${seo.esc(image)}" alt="${seo.esc(product.name)}" loading="lazy">` : ''}
+        ${image ? `<img src="${seo.esc(image)}" alt="${seo.esc(alt)}" loading="lazy" decoding="async">` : ''}
       </div>
     </article>`;
   }).join('');
