@@ -5,13 +5,12 @@ const STORE_ID = seo.STORE_ID || (seo.SITE + '/#store');
 const WEBSITE_ID = seo.WEBSITE_ID || (seo.SITE + '/#website');
 const CATALOG_ID = seo.SITE + '/#catalog';
 const PAGE_ID = seo.SITE + '/#webpage';
+const CRUMB_ID = seo.SITE + '/#breadcrumb';
 
 const HOME_TITLE = 'Vape Shop Bangladesh | Pods & Disposables | cloudStr';
 const KEYWORDS = 'vape bangladesh, vape shop bd, disposable vape price in bangladesh, pod device price in bd, nic salt bd, e-liquid dhaka, cash on delivery vape';
 const H1 = 'Vape Devices, Pods and E-liquid in Bangladesh';
 
-/* One source of truth: the visible FAQ and the FAQ schema are built from
-   this same array, so they can never drift apart. */
 const HOME_FAQ = [
   ['Where can I buy a vape in Bangladesh?',
    'cloudStr lists disposable vapes, pod devices, pod mods, nic salts, coils and freebase e-liquid with prices in BDT and cash on delivery across Bangladesh.'],
@@ -51,6 +50,82 @@ const STEPS = [
   ['Pay when it arrives', 'Checkout is cash on delivery, so you hand over the money only when the parcel reaches you.']
 ];
 
+const SEO_CSS = `
+.seo-h1,.seo-lede,.seo-trust-row,.seo-catalog,.seo-guide,.seo-steps,.seo-faq,.seo-note{
+--se:#ff5a1f;--sh:#ff8a3d;--sd:#c2360b;--sl:#b8ff3d;--sa:#ffb020;--sc:#3ddcff;--sm:#ff3d9e;--sr:#ff3b52;
+--sbg:#0a0908;--s1:#171412;--s2:#221c16;--sw:#f5efe6;--sdm:#c2b8ab;--scl:#8b8378;
+--sln:rgba(245,239,230,.10);--slh:rgba(255,90,31,.30);--sez:cubic-bezier(.22,1,.36,1);}
+.seo-h1{margin:.2rem 0 .55rem;font-size:clamp(1.65rem,3.9vw,2.5rem);line-height:1.1;letter-spacing:-.035em;font-weight:850;color:var(--sw);max-width:24ch}
+.seo-lede{margin:0 0 1.15rem;max-width:68ch;color:var(--sdm);font-size:1rem;line-height:1.68}
+.seo-trust-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 2.2rem}
+.seo-chip{display:inline-flex;align-items:center;gap:.45rem;padding:.4rem .8rem;border-radius:99px;font-size:.76rem;font-weight:650;background:rgba(255,90,31,.09);border:1px solid var(--slh);color:var(--sh)}
+.seo-chip svg{width:13px;height:13px;flex:none}
+.seo-chip.lime{background:rgba(184,255,61,.08);border-color:rgba(184,255,61,.28);color:var(--sl)}
+.seo-chip.cyan{background:rgba(61,220,255,.08);border-color:rgba(61,220,255,.28);color:var(--sc)}
+.seo-chip.warn{background:rgba(255,176,32,.08);border-color:rgba(255,176,32,.28);color:var(--sa)}
+.seo-catalog,.seo-guide,.seo-steps,.seo-faq{margin:0 0 2.6rem;color:var(--sw)}
+.seo-catalog>h2,.seo-guide>h2,.seo-steps>h2,.seo-faq>h2{margin:0 0 .5rem;font-size:clamp(1.25rem,2.6vw,1.65rem);letter-spacing:-.03em;line-height:1.18;font-weight:800}
+.seo-catalog>h2::before,.seo-guide>h2::before,.seo-steps>h2::before,.seo-faq>h2::before{content:"";display:block;width:34px;height:2px;margin-bottom:.7rem;border-radius:2px;background:linear-gradient(90deg,var(--se),var(--sm),transparent)}
+.seo-sub{margin:0 0 1.15rem;color:var(--sdm);font-size:.92rem;max-width:70ch;line-height:1.65}
+.seo-cat-links{display:flex;flex-wrap:wrap;gap:.45rem;margin:0 0 1.1rem}
+.seo-cat-links a{padding:.42rem .85rem;border-radius:99px;font-size:.8rem;font-weight:650;background:rgba(245,239,230,.045);border:1px solid var(--sln);color:var(--sdm);transition:transform .22s var(--sez),color .22s,border-color .22s,background .22s}
+.seo-cat-links a:hover{transform:translateY(-2px);color:#fff;border-color:transparent;background:linear-gradient(135deg,var(--sh),var(--sd))}
+.seo-catalog ul{list-style:none;margin:0;padding:.35rem;max-height:420px;overflow-y:auto;background:linear-gradient(165deg,var(--s1),var(--sbg));border:1px solid var(--sln);border-radius:18px;scrollbar-width:thin;scrollbar-color:var(--sd) #141210}
+.seo-catalog ul::-webkit-scrollbar{width:10px}
+.seo-catalog ul::-webkit-scrollbar-track{background:#141210;border-radius:99px}
+.seo-catalog ul::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--sh),var(--sd));border:2px solid #141210;border-radius:99px}
+.seo-catalog ul::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,var(--sl),var(--se))}
+.seo-catalog li{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;padding:.72rem .9rem;border-radius:12px;transition:background .2s}
+.seo-catalog li+li{border-top:1px solid rgba(245,239,230,.055)}
+.seo-catalog li:hover{background:rgba(255,90,31,.08)}
+.seo-catalog li>a{font-weight:650;font-size:.92rem;color:var(--sw);flex:1 1 200px;min-width:0}
+.seo-catalog li>a:hover{color:var(--sh)}
+.seo-cat{font-size:.7rem;color:var(--scl);letter-spacing:.06em;text-transform:uppercase}
+.seo-price{font-weight:750;font-size:.92rem;color:var(--sh);font-variant-numeric:tabular-nums}
+.seo-stock{display:inline-flex;align-items:center;gap:.35rem;font-size:.72rem;font-weight:700}
+.seo-stock::before{content:"";width:7px;height:7px;border-radius:99px;flex:none}
+.seo-stock.in{color:var(--sl)}.seo-stock.in::before{background:var(--sl);box-shadow:0 0 8px var(--sl)}
+.seo-stock.out{color:var(--sa)}.seo-stock.out::before{background:var(--sa);box-shadow:0 0 8px var(--sa)}
+.seo-empty{padding:1.4rem;border-radius:16px;background:rgba(255,176,32,.06);border:1px solid rgba(255,176,32,.22);color:var(--sdm);font-size:.9rem;line-height:1.65}
+.seo-guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(268px,1fr));gap:.9rem}
+.seo-guide-card{position:relative;padding:1.25rem;border-radius:18px;overflow:hidden;background:linear-gradient(165deg,var(--s1),var(--sbg));border:1px solid var(--sln);transition:transform .3s var(--sez),border-color .3s,box-shadow .3s}
+.seo-guide-card::after{content:"";position:absolute;inset:0;opacity:0;pointer-events:none;transition:opacity .35s;background:radial-gradient(72% 58% at 50% 0%,rgba(255,90,31,.16),transparent 72%)}
+.seo-guide-card:hover{transform:translateY(-4px);border-color:var(--slh);box-shadow:0 26px 50px -28px rgba(255,90,31,.4)}
+.seo-guide-card:hover::after{opacity:1}
+.seo-guide-card>*{position:relative}
+.seo-guide-card .n{font-size:.68rem;font-weight:800;letter-spacing:.18em;color:var(--sd);font-variant-numeric:tabular-nums}
+.seo-guide-card h3{margin:.4rem 0 .5rem;font-size:1.04rem;letter-spacing:-.02em;line-height:1.25}
+.seo-guide-card h3 a{color:var(--sw)}.seo-guide-card h3 a:hover{color:var(--sh)}
+.seo-guide-card p{margin:0 0 .85rem;font-size:.87rem;line-height:1.66;color:var(--sdm)}
+.seo-guide-card .go{display:inline-flex;align-items:center;gap:.4rem;font-size:.79rem;font-weight:700;color:var(--sh)}
+.seo-guide-card .go svg{width:14px;height:14px;transition:transform .25s var(--sez)}
+.seo-guide-card:hover .go svg{transform:translateX(4px)}
+.seo-guide-card:nth-child(2) .n{color:var(--sc)}.seo-guide-card:nth-child(3) .n{color:var(--sm)}
+.seo-guide-card:nth-child(4) .n{color:var(--sl)}.seo-guide-card:nth-child(5) .n{color:var(--sa)}
+.seo-guide-card:nth-child(6) .n{color:var(--sc)}
+.seo-step-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(228px,1fr));gap:.9rem}
+.seo-step{padding:1.2rem;border-radius:18px;background:linear-gradient(165deg,var(--s2),var(--sbg));border:1px solid var(--sln)}
+.seo-step .num{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;margin-bottom:.75rem;font-weight:850;font-size:.9rem;color:#fff;font-variant-numeric:tabular-nums;background:linear-gradient(135deg,var(--sh),var(--sd));box-shadow:0 10px 22px -12px rgba(255,90,31,.85)}
+.seo-step:nth-child(2) .num{background:linear-gradient(135deg,var(--sc),#1a7fa8)}
+.seo-step:nth-child(3) .num{background:linear-gradient(135deg,var(--sm),#a81a5f)}
+.seo-step:nth-child(4) .num{background:linear-gradient(135deg,var(--sl),#57c227);color:#0a2405}
+.seo-step b{display:block;font-size:.98rem;margin-bottom:.35rem;letter-spacing:-.015em}
+.seo-step p{margin:0;font-size:.86rem;line-height:1.62;color:var(--sdm)}
+.seo-faq details{border:1px solid var(--sln);border-radius:14px;margin-bottom:.6rem;overflow:hidden;background:linear-gradient(165deg,var(--s1),var(--sbg));transition:border-color .25s}
+.seo-faq details[open]{border-color:var(--slh)}
+.seo-faq summary{padding:.95rem 1.15rem;cursor:pointer;font-weight:700;font-size:.95rem;display:flex;align-items:center;gap:.75rem;list-style:none;color:var(--sw);transition:color .2s}
+.seo-faq summary::-webkit-details-marker{display:none}
+.seo-faq summary::after{content:"";margin-left:auto;width:9px;height:9px;flex:none;border-right:2px solid var(--sh);border-bottom:2px solid var(--sh);transform:rotate(45deg);transition:transform .3s var(--sez)}
+.seo-faq details[open] summary::after{transform:rotate(-135deg)}
+.seo-faq summary:hover{color:var(--sh)}
+.seo-faq details p{margin:0;padding:0 1.15rem 1.05rem;font-size:.89rem;line-height:1.72;color:var(--sdm)}
+.seo-note{display:flex;gap:.7rem;align-items:flex-start;padding:1rem 1.15rem;border-radius:14px;background:rgba(255,59,82,.055);border:1px solid rgba(255,59,82,.22);font-size:.84rem;line-height:1.62;color:var(--sdm);margin:0 0 2.4rem}
+.seo-note b{color:#ff8095;display:block;margin-bottom:.2rem;font-size:.88rem}
+.seo-note svg{width:20px;height:20px;flex:none;color:var(--sr);margin-top:2px}
+@media(max-width:640px){.seo-catalog ul{max-height:340px}.seo-catalog li{gap:.5rem}.seo-cat{order:3;flex-basis:100%}}
+@media(prefers-reduced-motion:reduce){.seo-catalog *,.seo-guide *,.seo-steps *,.seo-faq *{animation:none!important;transition:none!important}.seo-guide-card:hover{transform:none}}
+`;
+
 function money(value) {
   const n = Number(value);
   return Number.isFinite(n) ? '৳' + n.toLocaleString('en-US') : '';
@@ -71,8 +146,6 @@ function newestDate(products) {
   return last ? last.slice(0, 10) : '';
 }
 
-/* Server-rendered cards so the homepage carries real product content,
-   prices and image alt text before any JavaScript runs. */
 function cards(products) {
   return products.map((product) => {
     const priceText = money(product.price);
@@ -137,7 +210,7 @@ function catalogHtml(products) {
 }
 
 function guideHtml() {
-  const cardsHtml = GUIDE.map(([key, title, body], index) => {
+  const out = GUIDE.map(([key, title, body], index) => {
     const cat = seo.CATEGORIES[key];
     const path = cat ? cat.path : '/shop';
     const label = cat ? cat.label : 'Shop';
@@ -152,12 +225,12 @@ function guideHtml() {
   return `<section class="seo-guide" aria-label="How to choose a vape device">
     <h2>How to choose the right device</h2>
     <p class="seo-sub">Six categories, six different jobs. Use this to work out what fits how you vape before you compare prices.</p>
-    <div class="seo-guide-grid">${cardsHtml}</div>
+    <div class="seo-guide-grid">${out}</div>
   </section>`;
 }
 
 function stepsHtml() {
-  const items = STEPS.map(([title, body], index) => `<article class="seo-step">
+  const out = STEPS.map(([title, body], index) => `<article class="seo-step">
     <span class="num">${index + 1}</span>
     <b>${seo.esc(title)}</b>
     <p>${seo.esc(body)}</p>
@@ -165,13 +238,13 @@ function stepsHtml() {
   return `<section class="seo-steps" aria-label="How ordering works">
     <h2>How ordering works</h2>
     <p class="seo-sub">Four steps from browsing to paying at your door. No card details are needed at any point.</p>
-    <div class="seo-step-list">${items}</div>
+    <div class="seo-step-list">${out}</div>
   </section>`;
 }
 
 function noticeHtml() {
   return `<div class="seo-note">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" style="width:20px;height:20px;flex:none;color:#ff3b52;margin-top:2px" aria-hidden="true"><path d="M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
     <div><b>Adults 18+ only — nicotine is addictive</b>These products contain nicotine, an addictive chemical. They are not smoking-cessation medicine and are not risk-free. Age confirmation is required before ordering.</div>
   </div>`;
 }
@@ -216,23 +289,16 @@ function graph(products, description) {
     isPartOf: { '@id': WEBSITE_ID },
     about: { '@id': STORE_ID },
     mainEntity: { '@id': CATALOG_ID },
-    breadcrumb: { '@id': seo.SITE + '/#breadcrumb' }
+    breadcrumb: { '@id': CRUMB_ID }
   };
   if (modified) page.dateModified = modified;
 
   const breadcrumb = seo.breadcrumbSchema([{ name: 'Home', path: '/' }]);
-  breadcrumb['@id'] = seo.SITE + '/#breadcrumb';
+  breadcrumb['@id'] = CRUMB_ID;
 
   return {
     '@context': 'https://schema.org',
-    '@graph': [
-      seo.orgSchema(),
-      website,
-      page,
-      itemList,
-      seo.faqSchema(HOME_FAQ),
-      breadcrumb
-    ]
+    '@graph': [seo.orgSchema(), website, page, itemList, seo.faqSchema(HOME_FAQ), breadcrumb]
   };
 }
 
@@ -262,9 +328,9 @@ module.exports = async function handler(req, res) {
     jsonLd: graph(products, description)
   });
 
-  if (!html.includes('href="css/seo.css"')) {
+  if (!html.includes('id="cloudstr-seo-css"')) {
     html = html.replace('</head>',
-      `  <link rel="stylesheet" href="css/seo.css">\n`
+      `  <style id="cloudstr-seo-css">${SEO_CSS}</style>\n`
       + `  <link rel="alternate" hreflang="en-bd" href="${seo.SITE}/">\n`
       + `  <link rel="alternate" hreflang="x-default" href="${seo.SITE}/">\n`
       + `</head>`);
