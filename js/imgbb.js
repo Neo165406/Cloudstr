@@ -1,15 +1,16 @@
 /**
  * cloudStr — imgbb image upload for the admin product form.
  * Adds "Upload photo" under Product images; each uploaded photo's URL
- * is filled into an image field. The API key is typed once in the
- * dashboard and kept in this browser only (never committed to the repo).
+ * is filled into an image field. A key typed in the dashboard overrides
+ * DEFAULT_KEY in that browser.
  */
 (function () {
   const KEY_STORAGE = "cloudstr_imgbb_key";
+  const DEFAULT_KEY = "90190545c139a9442906f08503d04465";
   const MAX_BYTES = 32 * 1024 * 1024; // imgbb limit
 
   function readKey() {
-    try { return localStorage.getItem(KEY_STORAGE) || ""; } catch (e) { return ""; }
+    try { return localStorage.getItem(KEY_STORAGE) || DEFAULT_KEY; } catch (e) { return DEFAULT_KEY; }
   }
   function writeKey(value) {
     try { localStorage.setItem(KEY_STORAGE, value); } catch (e) { /* storage blocked */ }
