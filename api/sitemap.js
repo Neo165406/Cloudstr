@@ -38,14 +38,10 @@ module.exports = async function handler(req, res) {
     const newest = matches.map((product) => product.updateTime || '').sort().pop();
     return urlTag(seo.SITE + cat.path, '0.8', 'daily', newest ? newest.slice(0, 10) : '');
   }).filter(Boolean);
-  const productUrls = products.map((product) => {
-    const images = (Array.isArray(product.images) ? product.images : []).filter((src) => /^https?:\/\//.test(String(src))).slice(0, 4);
-    const imageTags = images.map((src) => `<image:image><image:loc>${xmlEscape(src)}</image:loc><image:title>${xmlEscape(product.name || '')}</image:title></image:image>`).join('');
-    const lastmod = product.updateTime ? `<lastmod>${product.updateTime.slice(0, 10)}</lastmod>` : '';
-    const priority = Number(product.stock) === 0 ? '0.4' : '0.6';
-    return `  <url><loc>${xmlEscape(seo.SITE + '/product/' + product.slug)}</loc>${lastmod}${imageTags}<changefreq>weekly</changefreq><priority>${priority}</priority></url>`;
-  });
-  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${[...staticUrls, ...categoryUrls, ...productUrls].join('\n')}\n</urlset>\n`;
+
+  // Product detail URLs are intentionally omitted from the sitemap under the
+  // current neutral compliance-audit scope. No product URLs are submitted here.
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...staticUrls, ...categoryUrls].join('\n')}\n</urlset>\n`;
   res.setHeader('Content-Type', 'application/xml; charset=utf-8');
   res.setHeader('Cache-Control', 's-maxage=3600, stale-while-revalidate=86400');
   res.status(200).send(xml);
