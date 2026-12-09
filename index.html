@@ -18,12 +18,15 @@
   <meta property="og:title" content="Vape Shop Bangladesh | Pods & Disposables | cloudStr">
   <meta property="og:description" content="Shop vape devices at cloudStr in Bangladesh. Disposables, pod kits, nic salts and e-liquid with BDT prices and cash on delivery. 18+ only.">
   <meta property="og:url" content="https://cloudstr.vercel.app/">
-  <meta property="og:image" content="https://cloudstr.vercel.app/assets/cloudstr-og.svg">
+  <meta property="og:image" content="https://cloudstr.vercel.app/assets/cloudstr-og.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="cloudStr vape store Bangladesh">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Vape Shop Bangladesh | Pods & Disposables | cloudStr">
   <meta name="twitter:description" content="Shop vape devices at cloudStr in Bangladesh. Disposables, pod kits, nic salts and e-liquid with BDT prices and cash on delivery. 18+ only.">
-  <meta name="twitter:image" content="https://cloudstr.vercel.app/assets/cloudstr-og.svg">
+  <meta name="twitter:image" content="https://cloudstr.vercel.app/assets/cloudstr-og.png">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/motion.css">
   <style>[hidden]{display:none !important;}</style>
@@ -337,33 +340,4 @@
         if (reel.type === "instagram") {
           const match = String(reel.url || "").match(/instagram\.com\/(?:reel|reels|p)\/([A-Za-z0-9_-]+)/);
           if (!match) return "";
-          media = '<iframe src="https://www.instagram.com/reel/' + match[1] + '/embed/" title="' + title + '" loading="lazy" allowfullscreen></iframe>';
-        } else {
-          let safeUrl = "";
-          try { const parsed = new URL(reel.url); if ((parsed.protocol === "https:" || parsed.protocol === "http:") && /\.(mp4|webm|ogg)$/i.test(parsed.pathname)) safeUrl = parsed.href; } catch (error) {}
-          if (!safeUrl) return "";
-          media = '<video src="' + safeUrl.replace(/&/g, "&amp;").replace(/"/g, "&quot;") + '" controls muted playsinline loop preload="metadata"></video>';
-        }
-        return '<article class="reel-card"><div class="reel-media">' + media + '</div><h3>' + title + '</h3></article>';
-      }).join("");
-      section.hidden = !track.children.length;
-    }
-  </script>
-  <script>
-    document.addEventListener("DOMContentLoaded", () => {
-      if (window.CLOUDSTR_SITE) window.CLOUDSTR_SITE.apply(document);
-      document.getElementById("new-arrivals-grid").innerHTML = getNewArrivals(4).map(renderProductCard).join("");
-      renderHeroBanners("hero-track");
-      renderNewsTicker("news-ticker");
-      renderBestSlider("best-track");
-      renderModelsCollage("models-collage");
-      renderCloudstrReels();
-
-      const order = ["coils-cartridges", "pod-devices", "podmod-devices", "nic-salts", "freebase-eliquid"];
-      document.getElementById("category-rows").innerHTML = order.map(renderCategoryRow).join("");
-
-      refreshReveal();
-    });
-  </script>
-</body>
-</html>
+          media = '<iframe src
