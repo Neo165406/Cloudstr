@@ -39,9 +39,19 @@ module.exports = async function handler(req, res) {
     return urlTag(seo.SITE + cat.path, '0.8', 'daily', newest ? newest.slice(0, 10) : '');
   }).filter(Boolean);
 
-  // Product detail URLs are intentionally omitted from the sitemap under the
-  // current neutral compliance-audit scope. No product URLs are submitted here.
-  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...staticUrls, ...categoryUrls].join('\n')}\n</urlset>\n`;
+  // Product pages are public, indexable detail pages. Include them so new and
+  // existing catalog URLs are discoverable even when they are not linked from
+  // the first rendered screen of a category page.
+  const productUrls = products
+    .filter((product) => product && product.slug)
+    .map((product) => urlTag(
+      seo.productUrl(product),
+      '0.7',
+      'weekly',
+      product.updateTime ? String(product.updateTime).slice(0, 10) : ''
+    ));
+
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...staticUrls, ...categoryUrls, ...productUrls].join('\n')}\n</urlset>\n`;
   res.setHeader('Content-Type', 'application/xml; charset=utf-8');
   res.setHeader('Cache-Control', 's-maxage=3600, stale-while-revalidate=86400');
   res.status(200).send(xml);
