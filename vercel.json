@@ -77,11 +77,6 @@
   ],
   "redirects": [
     {
-      "source": "/:path*/",
-      "destination": "/:path*",
-      "permanent": true
-    },
-    {
       "source": "/index",
       "destination": "/",
       "permanent": true

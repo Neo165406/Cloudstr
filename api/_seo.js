@@ -3,7 +3,7 @@ const fs = require('fs');
 const path = require('path');
 const B = require('../js/site-config.js');
 
-const SITE = 'https://cloudstr.vercel.app';
+const SITE = process.env.PUBLIC_SITE_URL || B.url || 'https://cloudstr.vercel.app';
 const FIREBASE_API_KEY = 'AIzaSyCPBaDHqdv5a-MjQvj18My4-i5-zFK_CWk';
 const PROJECT_ID = 'cloudstr-27fdc';
 const OG_IMAGE = `${SITE}/assets/cloudstr-og.svg`;
