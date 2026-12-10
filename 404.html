@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Not Found | cloudStr</title>
+  <meta name="description" content="The page you're looking for doesn't exist. Browse our vape shop for disposables, pod devices, nic salts and more.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/svg+xml" href="/assets/cloudstr-logo.svg">
+  <link rel="stylesheet" href="/css/style.css">
+  <style>
+    .error-container {
+      min-height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+    }
+    .error-content {
+      max-width: 600px;
+    }
+    .error-code {
+      font-size: 8rem;
+      font-weight: 900;
+      background: linear-gradient(135deg, #ff7a1a, #ff3d00);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      line-height: 1;
+      margin-bottom: 1rem;
+    }
+    .error-title {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: var(--text, #fff);
+    }
+    .error-message {
+      font-size: 1.1rem;
+      color: var(--muted, #999);
+      margin-bottom: 2rem;
+      line-height: 1.6;
+    }
+    .error-actions {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .error-btn {
+      padding: 0.875rem 2rem;
+      border-radius: 10px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .error-btn.primary {
+      background: linear-gradient(135deg, #ff7a1a, #ff3d00);
+      color: #fff;
+    }
+    .error-btn.primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(255, 122, 26, 0.4);
+    }
+    .error-btn.secondary {
+      background: rgba(255, 122, 26, 0.1);
+      color: #ff7a1a;
+      border: 1px solid rgba(255, 122, 26, 0.3);
+    }
+    .error-btn.secondary:hover {
+      background: rgba(255, 122, 26, 0.2);
+    }
+  </style>
+</head>
+<body>
+  <div class="error-container">
+    <div class="error-content">
+      <div class="error-code">404</div>
+      <h1 class="error-title">Page Not Found</h1>
+      <p class="error-message">
+        Oops! The page you're looking for doesn't exist or has been moved. 
+        Let's get you back to shopping for the best vape products in Bangladesh.
+      </p>
+      <div class="error-actions">
+        <a href="/" class="error-btn primary">Go to Homepage</a>
+        <a href="/shop" class="error-btn secondary">Browse Shop</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
