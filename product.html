@@ -5,93 +5,115 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Product — cloudStr</title>
   <meta name="description" content="Product detail on cloudStr — a concept vape storefront. 18+ only, working cart and checkout (Cash on Delivery).">
-<link rel="stylesheet" href="css/style.css">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta property="og:type" content="product">
+  <meta property="og:title" content="Product — cloudStr">
+  <meta property="og:description" content="Product detail on cloudStr — a concept vape storefront. 18+ only.">
+  <meta property="og:image" content="https://cloudstr.vercel.app/assets/cloudstr-og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://cloudstr.vercel.app/">
+  <link rel="icon" type="image/svg+xml" href="/assets/cloudstr-logo.svg">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/motion.css">
 </head>
 <body>
-  <!-- RESTORE_MARKER: full file will be pushed via successive updates if truncated -->
-  <div id="age-gate" role="dialog" aria-modal="true" aria-labelledby="age-gate-title">
-    <div class="age-card">
-      <span class="badge-pill">18+ Only</span>
-      <h2 id="age-gate-title">Are you 18 years of age or older?</h2>
-      <p>cloudStr sells nicotine vaping products. You must confirm your age to continue.</p>
-      <div class="age-actions">
-        <button class="btn btn-ghost" id="age-exit">Exit</button>
-        <button class="btn btn-primary" id="age-enter">Yes, I'm 18+</button>
+  <div id="page-loader"><div class="loader-ring"></div></div>
+
+  <header class="site-header">
+    <div class="wrap navbar">
+      <div class="nav-left">
+        <button class="icon-btn" id="menu-btn" aria-label="Open categories">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg>
+        </button>
+        <button class="icon-btn" id="search-btn" aria-label="Search products">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        </button>
+      </div>
+      <a href="/" class="logo logo-image" aria-label="cloudStr home"><img src="/assets/cloudstr-logo.svg" alt="cloudStr" width="160" height="40" /></a>
+      <div class="nav-right">
+        <a href="/cart.html" class="icon-btn" aria-label="Cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3h2l2.4 12.4a2 2 0 0 0 2 1.6h7.2a2 2 0 0 0 2-1.6L21 8H6"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
+          <span class="count-badge" id="cart-count" style="display:none;">0</span>
+        </a>
       </div>
     </div>
-  </div>
-  <main class="section"><div class="wrap" id="product-root"></div></main>
-  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-analytics-compat.js"></script>
-  <script src="js/firebase-config.js"></script>
-  <script src="js/products.js"></script>
-  <script src="js/card-motion.js"></script>
-  <script src="js/cart.js"></script>
-  <script src="js/app.js"></script>
+  </header>
+
+  <main class="product-main">
+    <div class="wrap">
+      <nav aria-label="Breadcrumb" class="breadcrumb">
+        <ol>
+          <li><a href="/">Home</a></li>
+          <li><a href="/shop">Shop</a></li>
+          <li aria-current="page" id="breadcrumb-product">Product</li>
+        </ol>
+      </nav>
+
+      <div id="product-content" class="product-detail">
+        <!-- Product content will be loaded here -->
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-bottom">
+        © 2026 cloudStr. 18+ only. Nicotine is an addictive substance.
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/site-config.js"></script>
+  <script src="/js/products.js"></script>
+  <script src="/js/cart.js"></script>
+  <script src="/js/product-seo.js"></script>
   <script>
-    const slug = new URLSearchParams(window.location.search).get("slug")
-      || (window.location.pathname.match(/^\/product\/([^/?#]+)/) || [])[1]
-      || null;
-    const root = document.getElementById("product-root");
-    function renderProductPage(product) {
-      if (!product) {
-        root.innerHTML = `<div class=\"empty-state\"><h3>We couldn't find that product</h3><a href=\"/shop\" class=\"btn btn-primary\">Back to shop</a></div>`;
-        return;
+    // Load product and trigger SEO update
+    async function loadProduct() {
+      const slug = window.location.pathname.split('/product/')[1];
+      if (!slug) return;
+
+      try {
+        const products = await window.Products.getAll();
+        const product = products.find(p => p.slug === slug);
+        
+        if (product) {
+          window.currentProduct = product;
+          window.dispatchEvent(new CustomEvent('productDataLoaded', { 
+            detail: { product } 
+          }));
+          
+          // Update breadcrumb
+          document.getElementById('breadcrumb-product').textContent = product.name;
+          
+          // Render product (your existing product rendering logic)
+          renderProduct(product);
+        }
+      } catch (error) {
+        console.error('Error loading product:', error);
       }
-      document.title = product.name + " Price in Bangladesh | cloudStr";
-      const inStock = product.stock > 0;
-      const specsRows = Object.entries(product.specs || {}).map(([k, v]) => `<tr><td>${k}</td><td>${v}</td></tr>`).join("") || `<tr><td colspan=\"2\">No specifications listed.</td></tr>`;
-      root.innerHTML = `
-        <div class=\"breadcrumbs\"><a href=\"/\">Home</a> / <a href=\"/shop\">${(CATEGORY_LABELS||{})[product.category]||product.category}</a> / <span>${product.name}</span></div>
-        <div class=\"product-detail\">
-          <div>
-            <div class=\"gallery-main\"><img id=\"gallery-main-img\" src=\"${(product.images||[])[0]||''}\" alt=\"${product.name}\"></div>
-          </div>
-          <div>
-            <span class=\"badge-pill ${inStock ? 'badge-instock' : 'badge-outstock'}\">${inStock ? 'In Stock' : 'Out of Stock'}</span>
-            <h1 style=\"margin-top:0.6rem;\">${product.name} Price in BD</h1>
-            ${product.hideDescription ? '' : `<p class=\"lede\" style=\"margin-top:0.6rem;\">${product.description || ''}</p>`}
-            <div class=\"detail-price-row\"><span class=\"detail-price\">${formatPrice(product.price)}</span></div>
-            <div class=\"notice-box\"><span>18+ only. Nicotine products are addictive.</span></div>
-            <div class=\"detail-actions\">
-              <div class=\"qty-stepper\"><button type=\"button\" id=\"qty-minus\">−</button><span id=\"qty-value\">1</span><button type=\"button\" id=\"qty-plus\">+</button></div>
-              <button class=\"btn btn-primary\" id=\"add-to-cart-btn\" ${inStock ? '' : 'disabled'} style=\"flex:1;\">${inStock ? 'Add to Cart' : 'Out of Stock'}</button>
-            </div>
-            <div class=\"tabs\">
-              <div class=\"tab-list\" role=\"tablist\">
-                ${product.hideDescription ? '' : `<button class=\"tab-btn active\" data-tab=\"desc\">Description</button>`}
-                <button class=\"tab-btn ${product.hideDescription ? 'active' : ''}\" data-tab=\"specs\">Specs</button>
-                <button class=\"tab-btn\" data-tab=\"reviews\">Reviews</button>
-              </div>
-              ${product.hideDescription ? '' : `<div class=\"tab-panel active\" data-panel=\"desc\"><p>${product.description || ''}</p></div>`}
-              <div class=\"tab-panel ${product.hideDescription ? 'active' : ''}\" data-panel=\"specs\"><table class=\"spec-table\">${specsRows}</table></div>
-              <div class=\"tab-panel\" data-panel=\"reviews\"><p style=\"color:var(--muted);\">No reviews yet for this product.</p></div>
-            </div>
-          </div>
-        </div>`;
-      let qty = 1;
-      const qtyEl = document.getElementById('qty-value');
-      document.getElementById('qty-minus')?.addEventListener('click', () => { qty = Math.max(1, qty - 1); qtyEl.textContent = qty; });
-      document.getElementById('qty-plus')?.addEventListener('click', () => { qty += 1; qtyEl.textContent = qty; });
-      document.getElementById('add-to-cart-btn')?.addEventListener('click', () => { if (typeof addToCart === 'function') addToCart(product.id, qty); });
-      document.querySelectorAll('.tab-btn').forEach((btn) => btn.addEventListener('click', () => {
-        document.querySelectorAll('.tab-btn').forEach((b) => b.classList.remove('active'));
-        document.querySelectorAll('.tab-panel').forEach((p) => p.classList.remove('active'));
-        btn.classList.add('active');
-        document.querySelector(`[data-panel=\"${btn.dataset.tab}\"]`)?.classList.add('active');
-      }));
     }
-    let product = slug ? getProductBySlug(slug) : null;
-    if (product) {
-      renderProductPage(product);
-    } else if (!window.__cloudstrCatalogReady) {
-      document.addEventListener('cloudstr-products-updated', () => {
-        product = slug ? getProductBySlug(slug) : null;
-        renderProductPage(product);
-      }, { once: true });
-    } else {
-      renderProductPage(null);
+
+    function renderProduct(product) {
+      const container = document.getElementById('product-content');
+      const image = product.image || product.images?.[0] || '/assets/cloudstr-og.png';
+      
+      container.innerHTML = `
+        <div class="product-grid-detail">
+          <div class="product-images">
+            <img src="${image}" alt="${product.name}" width="600" height="600" loading="eager">
+          </div>
+          <div class="product-info">
+            <h1>${product.name}</h1>
+            <div class="product-price">৳${product.price}</div>
+            <div class="product-description">${product.description || ''}</div>
+            <button class="btn btn-primary" onclick="addToCart('${product.id}')">Add to Cart</button>
+          </div>
+        </div>
+      `;
     }
+
+    loadProduct();
   </script>
 </body>
 </html>
