@@ -6,7 +6,7 @@ const B = require('../js/site-config.js');
 const SITE = process.env.PUBLIC_SITE_URL || B.url || 'https://cloudstr.vercel.app';
 const FIREBASE_API_KEY = 'AIzaSyCPBaDHqdv5a-MjQvj18My4-i5-zFK_CWk';
 const PROJECT_ID = 'cloudstr-27fdc';
-const OG_IMAGE = `${SITE}/assets/cloudstr-og.svg`;
+const OG_IMAGE = `${SITE}/assets/cloudstr-og.png`;
 const STORE_ID = `${SITE}/#store`;
 const WEBSITE_ID = `${SITE}/#website`;
 
@@ -272,7 +272,7 @@ function applyHead(html, seo) {
     html = html.replace('<head>', '<head>\n  <base href="/">');
   }
   if (seo.jsonLd) {
-    const block = `<script type="application/ld+json" id="cloudstr-seo-ld">${JSON.stringify(seo.jsonLd).replace(/</g, '\\u003c')}</script>`;
+    const block = `<script type="application/ld+json" id="cloudstr-seo-ld">${JSON.stringify(seo.jsonLd).replace(/</g, 'u003c')}</script>`;
     html = html.includes('id="cloudstr-seo-ld"')
       ? html.replace(/<script type="application\/ld\+json" id="cloudstr-seo-ld">[\s\S]*?<\/script>/, block)
       : html.replace('</head>', `  ${block}\n</head>`);
