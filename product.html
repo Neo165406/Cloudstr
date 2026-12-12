@@ -1,119 +1,981 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-BD">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Product — cloudStr</title>
-  <meta name="description" content="Product detail on cloudStr — a concept vape storefront. 18+ only, working cart and checkout (Cash on Delivery).">
-  <meta name="robots" content="index,follow,max-image-preview:large">
-  <meta property="og:type" content="product">
-  <meta property="og:title" content="Product — cloudStr">
-  <meta property="og:description" content="Product detail on cloudStr — a concept vape storefront. 18+ only.">
-  <meta property="og:image" content="https://cloudstr.vercel.app/assets/cloudstr-og.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="canonical" href="https://cloudstr.vercel.app/">
-  <link rel="icon" type="image/svg+xml" href="/assets/cloudstr-logo.svg">
-  <link rel="stylesheet" href="/css/style.css">
-  <link rel="stylesheet" href="/css/motion.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>Product Details | cloudStr Vape Shop Bangladesh</title>
+<meta name="description" content="Buy authentic vape devices, pod kits, disposables, nic salts and e-liquids at cloudStr Bangladesh. BDT prices, Cash on Delivery nationwide. 18+ only.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#0b0b0d">
+<meta name="author" content="cloudStr">
+<meta name="geo.region" content="BD">
+<meta name="geo.placename" content="Bangladesh">
+<meta name="geo.position" content="23.8103;90.4125">
+<meta name="ICBM" content="23.8103, 90.4125">
+<link rel="canonical" href="https://cloudstr.vercel.app/shop.html">
+<link rel="alternate" hreflang="en-BD" href="https://cloudstr.vercel.app/shop.html">
+<link rel="alternate" hreflang="x-default" href="https://cloudstr.vercel.app/shop.html">
+<link rel="icon" type="image/svg+xml" href="/assets/cloudstr-logo.svg">
+<link rel="apple-touch-icon" href="/assets/cloudstr-logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="cloudStr">
+<meta property="og:locale" content="en_BD">
+<meta property="og:title" content="cloudStr — Authentic Vape Devices in Bangladesh">
+<meta property="og:description" content="Scan-verified disposables, pod kits, nic salts and e-liquids. BDT prices, Cash on Delivery nationwide. 18+ only.">
+<meta property="og:url" content="https://cloudstr.vercel.app/shop.html">
+<meta property="og:image" content="https://cloudstr.vercel.app/assets/cloudstr-og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="cloudStr vape store Bangladesh">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="cloudStr — Authentic Vape Devices in Bangladesh">
+<meta name="twitter:description" content="Scan-verified disposables, pod kits, nic salts and e-liquids. BDT prices, Cash on Delivery nationwide. 18+ only.">
+<meta name="twitter:image" content="https://cloudstr.vercel.app/assets/cloudstr-og.png">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {"@type":"Organization","@id":"https://cloudstr.vercel.app/#organization","name":"cloudStr","url":"https://cloudstr.vercel.app/","logo":"https://cloudstr.vercel.app/assets/cloudstr-logo.svg","contactPoint":{"@type":"ContactPoint","telephone":"+8801870034368","contactType":"customer service","areaServed":"BD","availableLanguage":["en","bn"]}},
+    {"@type":"WebSite","@id":"https://cloudstr.vercel.app/#website","url":"https://cloudstr.vercel.app/","name":"cloudStr Vape Shop Bangladesh","publisher":{"@id":"https://cloudstr.vercel.app/#organization"}},
+    {"@type":"Store","@id":"https://cloudstr.vercel.app/#store","name":"cloudStr Vape Shop","image":"https://cloudstr.vercel.app/assets/cloudstr-og.png","url":"https://cloudstr.vercel.app/","telephone":"+8801870034368","priceRange":"৳৳","currenciesAccepted":"BDT","paymentAccepted":"Cash on Delivery, bKash, Nagad","address":{"@type":"PostalAddress","addressCountry":"BD","addressLocality":"Dhaka"},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"10:00","closes":"22:00"}}
+  ]
+}
+</script>
+<style>
+:root{
+  --bg0:#07070c;--bg1:#0d0d16;--bg2:#141422;--bg3:#1b1b2e;
+  --line:rgba(150,160,255,.14);--line2:rgba(150,160,255,.28);
+  --cyan:#22d3ee;--cyan2:#0ea5e9;--violet:#8b5cf6;--magenta:#ff3d9a;
+  --amber:#ffb547;--green:#2fd48f;--red:#ff5d6c;
+  --ink:#f2f4ff;--mut:#a9adc7;--dim:#787d99;
+  --grad:linear-gradient(120deg,#22d3ee 0%,#8b5cf6 55%,#ff3d9a 110%);
+  --r-s:12px;--r-m:18px;--r-l:26px;--header-h:104px;
+  --shadow:0 18px 50px -18px rgba(0,0,0,.65);
+  --fd:"Space Grotesk",system-ui,sans-serif;--fb:"Inter",system-ui,-apple-system,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--fb);background:var(--bg0);color:var(--ink);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body.locked{overflow:hidden}
+[hidden]{display:none!important}
+::selection{background:rgba(34,211,238,.35);color:#fff}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+input,select{font-family:inherit}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:2px;border-radius:6px}
+::-webkit-scrollbar{width:11px;height:11px}
+::-webkit-scrollbar-track{background:var(--bg1)}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--cyan2),var(--violet));border-radius:99px;border:2px solid var(--bg1)}
+::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,var(--cyan),var(--magenta))}
+*{scrollbar-width:thin;scrollbar-color:#6d5bd0 var(--bg1)}
+body::after{content:"";position:fixed;inset:-50%;z-index:240;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain 9s steps(6) infinite}
+@keyframes grain{0%,100%{transform:translate(0,0)}20%{transform:translate(-4%,3%)}40%{transform:translate(3%,-5%)}60%{transform:translate(-5%,-2%)}80%{transform:translate(4%,4%)}}
+.container{width:min(1200px,92%);margin-inline:auto}
+section{scroll-margin-top:calc(var(--header-h) + 16px)}
+.skip{position:fixed;top:-60px;left:16px;z-index:400;background:var(--cyan);color:#04121a;padding:10px 18px;border-radius:10px;font-weight:700;transition:top .2s}
+.skip:focus{top:12px}
+h1,h2,h3,.disp{font-family:var(--fd);letter-spacing:-.02em;line-height:1.12}
+.h2{font-size:clamp(1.6rem,3.4vw,2.4rem);font-weight:700}
+.kicker{display:inline-flex;align-items:center;gap:.55rem;font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--cyan)}
+.kicker::before{content:"";width:26px;height:2px;background:var(--grad);border-radius:2px}
+.sub{color:var(--mut);max-width:60ch}
+.grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;font-weight:700;font-size:.95rem;padding:.85rem 1.5rem;border-radius:14px;transition:transform .18s,box-shadow .18s,filter .18s,background .18s;white-space:nowrap}
+.btn:active{transform:scale(.96)}
+.btn-p{background:var(--grad);color:#05060d;box-shadow:0 10px 30px -10px rgba(139,92,246,.55)}
+.btn-p:hover{filter:brightness(1.12);transform:translateY(-2px)}
+.btn-o{border:1.5px solid var(--line2);color:var(--ink);background:rgba(255,255,255,.03)}
+.btn-o:hover{border-color:var(--cyan);background:rgba(34,211,238,.08);transform:translateY(-2px)}
+.btn-wa{background:#1fbf5f;color:#04140b}
+.btn-wa:hover{filter:brightness(1.1);transform:translateY(-2px)}
+.btn-dark{background:#0a0a12;color:#fff}
+.btn-dark:hover{transform:translateY(-2px)}
+.btn[disabled]{opacity:.45;cursor:not-allowed;transform:none!important;filter:none!important}
+.btn-sm{padding:.55rem 1rem;font-size:.85rem;border-radius:11px}
+.icon-btn{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:13px;border:1.5px solid var(--line);background:rgba(255,255,255,.03);transition:.18s;position:relative}
+.icon-btn:hover{border-color:var(--cyan);background:rgba(34,211,238,.1);transform:translateY(-2px)}
+#siteHeader{position:fixed;inset:0 0 auto;z-index:100;transition:box-shadow .3s}
+#siteHeader.scrolled{box-shadow:0 12px 40px -12px rgba(0,0,0,.7)}
+.ann{background:var(--grad);color:#05060d;font-size:.8rem;font-weight:700;text-align:center;padding:.45rem 1rem}
+.ann a{text-decoration:underline;text-underline-offset:3px}
+.nav-wrap{background:rgba(9,9,15,.72);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--line);transition:background .3s}
+#siteHeader.scrolled .nav-wrap{background:rgba(8,8,13,.92)}
+.nav{display:flex;align-items:center;gap:1.4rem;height:64px}
+.logo{display:flex;align-items:center;gap:.6rem;font-family:var(--fd);font-weight:700;font-size:1.32rem;letter-spacing:-.02em}
+.logo b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.nav-links{display:flex;gap:.2rem;margin-inline:auto}
+.nav-links a{padding:.5rem .85rem;border-radius:10px;font-size:.92rem;font-weight:600;color:var(--mut);transition:.18s;position:relative}
+.nav-links a:hover{color:var(--ink);background:rgba(255,255,255,.05)}
+.nav-links a.active{color:var(--cyan)}
+.nav-links a.active::after{content:"";position:absolute;left:.85rem;right:.85rem;bottom:2px;height:2px;background:var(--grad);border-radius:2px}
+.nav-cta{display:flex;align-items:center;gap:.6rem}
+#cartCount{position:absolute;top:-7px;right:-7px;min-width:21px;height:21px;padding:0 5px;border-radius:99px;background:var(--magenta);color:#fff;font-size:.72rem;font-weight:800;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 3px var(--bg0)}
+#cartCount.pop{animation:pop .45s cubic-bezier(.2,2,.4,1)}
+@keyframes pop{0%{transform:scale(.4)}60%{transform:scale(1.35)}100%{transform:scale(1)}}
+#menuBtn{display:none}
+#menuBtn .bars{width:20px;height:14px;position:relative}
+#menuBtn .bars span{position:absolute;left:0;width:100%;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+#menuBtn .bars span:nth-child(1){top:0}#menuBtn .bars span:nth-child(2){top:6px}#menuBtn .bars span:nth-child(3){top:12px}
+#menuBtn[aria-expanded="true"] .bars span:nth-child(1){top:6px;transform:rotate(45deg)}
+#menuBtn[aria-expanded="true"] .bars span:nth-child(2){opacity:0}
+#menuBtn[aria-expanded="true"] .bars span:nth-child(3){top:6px;transform:rotate(-45deg)}
+#mobileMenu{position:fixed;top:var(--header-h);left:0;right:0;z-index:99;background:rgba(10,10,17,.97);backdrop-filter:blur(20px);border-bottom:1px solid var(--line2);padding:1rem 4% 1.4rem;display:none;flex-direction:column;gap:.2rem;transform-origin:top;animation:menuIn .25s ease}
+#mobileMenu.open{display:flex}
+@keyframes menuIn{from{opacity:0;transform:scaleY(.92)}to{opacity:1;transform:scaleY(1)}}
+#mobileMenu a{padding:.85rem .6rem;border-radius:12px;font-weight:600;color:var(--mut);border-bottom:1px solid var(--line)}
+#mobileMenu a:hover{color:var(--cyan);background:rgba(34,211,238,.06)}
+#menuScrim{position:fixed;inset:0;z-index:98;background:rgba(4,4,8,.6);display:none}
+#menuScrim.show{display:block}
+.p-hero{position:relative;padding:calc(var(--header-h) + 30px) 0 3rem;overflow:hidden;background:radial-gradient(55% 75% at 85% 8%,rgba(139,92,246,.16),transparent 60%),radial-gradient(45% 65% at 8% 90%,rgba(34,211,238,.12),transparent 60%),var(--bg0)}
+.hero-bg{position:absolute;inset:0;pointer-events:none;will-change:transform}
+.aurora{position:absolute;border-radius:50%;filter:blur(90px);opacity:.5;pointer-events:none;will-change:transform}
+.a1{width:500px;height:500px;top:-170px;right:-130px;background:radial-gradient(circle,rgba(139,92,246,.55),rgba(255,61,154,.2) 60%,transparent 70%);animation:drift1 19s ease-in-out infinite alternate}
+.a2{width:440px;height:440px;bottom:-210px;left:-150px;background:radial-gradient(circle,rgba(34,211,238,.5),transparent 70%);animation:drift2 23s ease-in-out infinite alternate}
+@keyframes drift1{from{transform:translate(0,0) scale(1)}to{transform:translate(-70px,60px) scale(1.15)}}
+@keyframes drift2{from{transform:translate(0,0) scale(1.1)}to{transform:translate(80px,-50px) scale(.95)}}
+.crumbs{position:relative;display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;font-size:.82rem;color:var(--dim);margin-bottom:1.6rem}
+.crumbs a:hover{color:var(--cyan)}
+.crumbs .sep{opacity:.5}
+.crumbs .cur{color:var(--mut);font-weight:600}
+.product-grid{position:relative;display:grid;grid-template-columns:1.02fr .98fr;gap:2.6rem;align-items:start}
+.gallery{position:sticky;top:calc(var(--header-h) + 22px)}
+.stage{position:relative;border-radius:var(--r-l);border:1px solid var(--line);background:radial-gradient(75% 85% at 50% 95%,var(--art-glow,rgba(139,92,246,.25)),transparent 72%),var(--bg2);aspect-ratio:1/.92;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.stage svg{width:66%;max-width:380px;filter:drop-shadow(0 30px 50px rgba(0,0,0,.5));animation:hover 6s ease-in-out infinite alternate;transition:transform .3s}
+.stage:hover svg{transform:scale(1.04)}
+@keyframes hover{from{transform:translateY(-10px) rotate(-1.5deg)}to{transform:translateY(12px) rotate(1.5deg)}}
+.stage .badge{position:absolute;top:1rem;left:1rem;z-index:2;padding:.3rem .75rem;border-radius:99px;font-size:.7rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.b-best{background:var(--amber);color:#241300}.b-new{background:var(--cyan);color:#03222a}.b-sale{background:var(--magenta);color:#fff}.b-hot{background:var(--red);color:#fff}
+.stage-tools{position:absolute;top:1rem;right:1rem;z-index:2;display:flex;gap:.5rem}
+.stage-tools button{width:38px;height:38px;border-radius:11px;background:rgba(10,10,18,.8);border:1px solid var(--line2);color:var(--mut);display:flex;align-items:center;justify-content:center;transition:.18s;backdrop-filter:blur(8px)}
+.stage-tools button:hover{color:var(--cyan);border-color:var(--cyan);transform:translateY(-2px)}
+.thumbs{display:flex;gap:.7rem;margin-top:.9rem}
+.thumb{flex:1;aspect-ratio:1/.8;border-radius:var(--r-s);border:1.5px solid var(--line);background:var(--bg2);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:.18s;overflow:hidden}
+.thumb svg{width:62%;filter:drop-shadow(0 8px 14px rgba(0,0,0,.4))}
+.thumb:hover{border-color:var(--line2);transform:translateY(-2px)}
+.thumb.on{border-color:var(--cyan);box-shadow:0 0 0 3px rgba(34,211,238,.14)}
+.gallery-note{margin-top:.9rem;font-size:.78rem;color:var(--dim);display:flex;gap:.5rem;align-items:center}
+.gallery-note .dot{width:7px;height:7px;border-radius:50%;background:var(--green);flex:none}
+.buybox{border-radius:var(--r-l);border:1px solid var(--line);background:linear-gradient(165deg,rgba(255,255,255,.04),transparent),var(--bg1);padding:2rem 1.9rem;position:relative;overflow:hidden}
+.buybox::before{content:"";position:absolute;top:-100px;right:-80px;width:260px;height:200px;background:var(--grad);filter:blur(90px);opacity:.22;pointer-events:none}
+.buybox .brand{font-size:.74rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);position:relative}
+.buybox h1{font-size:clamp(1.7rem,3.4vw,2.5rem);margin:.4rem 0 .6rem;position:relative}
+.rate-row{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;margin-bottom:1rem;position:relative}
+.stars{color:var(--amber);letter-spacing:.12em;font-size:.95rem}
+.rate-row .num{font-weight:700;color:var(--amber)}
+.rate-row a{font-size:.84rem;color:var(--mut)}
+.rate-row a:hover{color:var(--cyan)}
+.price-row{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap;margin-bottom:.4rem;position:relative}
+.price-row b{font-family:var(--fd);font-size:2.3rem;color:var(--amber);font-weight:700}
+.price-row s{color:var(--dim);font-size:1.05rem}
+.save{font-size:.72rem;font-weight:800;color:var(--green);background:rgba(47,212,143,.12);padding:.25rem .65rem;border-radius:99px}
+.stock-line{font-size:.84rem;font-weight:700;margin-bottom:1.3rem;position:relative;display:flex;align-items:center;gap:.5rem}
+.stock-line .dot{width:8px;height:8px;border-radius:50%;flex:none}
+.in-stock{color:var(--green)}.in-stock .dot{background:var(--green);box-shadow:0 0 10px var(--green)}
+.low-stock{color:var(--amber)}.low-stock .dot{background:var(--amber);box-shadow:0 0 10px var(--amber)}
+.out-stock{color:var(--red)}.out-stock .dot{background:var(--red)}
+.desc{font-size:.94rem;color:var(--mut);margin-bottom:1.4rem;position:relative}
+.field{margin-bottom:1.2rem;position:relative}
+.field label{display:block;font-size:.76rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin-bottom:.5rem}
+.nic-opts{display:flex;gap:.55rem;flex-wrap:wrap}
+.nic-opt{padding:.6rem 1.1rem;border-radius:12px;border:1.5px solid var(--line);font-size:.88rem;font-weight:700;color:var(--mut);transition:.15s}
+.nic-opt:hover{border-color:var(--cyan)}
+.nic-opt.on{background:rgba(34,211,238,.14);border-color:var(--cyan);color:var(--cyan)}
+.buy-row{display:flex;gap:.8rem;align-items:stretch;margin-bottom:.9rem;position:relative}
+.qty{display:flex;align-items:center;border:1.5px solid var(--line2);border-radius:14px;overflow:hidden;background:var(--bg2)}
+.qty button{width:42px;height:100%;min-height:52px;font-size:1.2rem;font-weight:700;color:var(--cyan);transition:.15s;display:flex;align-items:center;justify-content:center}
+.qty button:hover{background:rgba(34,211,238,.14)}
+.qty button[disabled]{opacity:.3;cursor:not-allowed}
+.qty output{min-width:40px;text-align:center;font-size:1rem;font-weight:700}
+.buy-row .btn{flex:1;min-height:52px}
+.wa-order{width:100%;margin-bottom:1.3rem;position:relative}
+.trust-mini{list-style:none;display:flex;flex-direction:column;gap:.6rem;padding-top:1.2rem;border-top:1px solid var(--line);position:relative}
+.trust-mini li{display:flex;gap:.65rem;align-items:flex-start;font-size:.85rem;color:var(--mut)}
+.trust-mini .ico{flex:none;width:24px;height:24px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:.8rem}
+.meta-grid{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-top:1.2rem;padding-top:1.2rem;border-top:1px solid var(--line);position:relative}
+.meta-grid div{font-size:.78rem}
+.meta-grid span{display:block;color:var(--dim);font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:.68rem}
+.meta-grid b{color:var(--mut);font-weight:600}
+.sec{padding:4rem 0;position:relative}
+#details{background:linear-gradient(180deg,var(--bg0),var(--bg1) 40%,var(--bg0))}
+.tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.8rem;border-bottom:1px solid var(--line);padding-bottom:.9rem}
+.tab{padding:.65rem 1.2rem;border-radius:12px;font-size:.9rem;font-weight:700;color:var(--mut);transition:.18s;border:1.5px solid transparent}
+.tab:hover{color:var(--ink);background:rgba(255,255,255,.04)}
+.tab.on{background:var(--grad);color:#05060d}
+.panel{display:none;animation:cardIn .4s both}
+.panel.on{display:block}
+@keyframes cardIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.prose{max-width:800px}
+.prose p{color:var(--mut);font-size:.95rem;margin-bottom:1rem}
+.feature-list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:.9rem;margin-top:1.4rem}
+.feature-list li{display:flex;gap:.7rem;align-items:flex-start;padding:1rem;border-radius:var(--r-s);border:1px solid var(--line);background:var(--bg2)}
+.feature-list .chk{flex:none;width:24px;height:24px;border-radius:50%;background:rgba(47,212,143,.15);border:1px solid rgba(47,212,143,.45);color:var(--green);display:flex;align-items:center;justify-content:center;font-size:.75rem;font-weight:800;margin-top:2px}
+.feature-list b{display:block;font-size:.9rem}
+.feature-list span{font-size:.8rem;color:var(--mut)}
+.spec-table{width:100%;max-width:720px;border-collapse:collapse;border:1px solid var(--line);border-radius:var(--r-m);overflow:hidden}
+.spec-table tr{border-bottom:1px solid var(--line)}
+.spec-table tr:last-child{border-bottom:none}
+.spec-table tr:nth-child(odd){background:rgba(255,255,255,.02)}
+.spec-table th,.spec-table td{padding:.9rem 1.2rem;text-align:left;font-size:.9rem}
+.spec-table th{color:var(--dim);font-weight:700;width:40%;letter-spacing:.04em}
+.spec-table td{color:var(--mut);font-weight:600}
+.ship-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem;max-width:860px}
+.ship-card{padding:1.4rem;border-radius:var(--r-m);border:1px solid var(--line);background:var(--bg2)}
+.ship-card .em{font-size:1.5rem;margin-bottom:.6rem}
+.ship-card b{display:block;font-family:var(--fd);font-size:1.05rem;margin-bottom:.4rem}
+.ship-card p{font-size:.86rem;color:var(--mut)}
+.ship-card a{color:var(--cyan);font-weight:600}
+.ship-card a:hover{text-decoration:underline}
+.rev-summary{display:grid;grid-template-columns:auto 1fr;gap:2.4rem;align-items:center;max-width:760px;margin-bottom:2rem;padding:1.6rem;border-radius:var(--r-m);border:1px solid var(--line);background:var(--bg2)}
+.rev-big{font-family:var(--fd);font-size:3.2rem;font-weight:700;color:var(--amber);line-height:1}
+.rev-bars{display:flex;flex-direction:column;gap:.45rem;flex:1}
+.rev-bar{display:flex;align-items:center;gap:.7rem;font-size:.78rem;color:var(--dim)}
+.rev-bar .lbl{width:28px;font-weight:700;color:var(--mut)}
+.rev-bar .track{flex:1;height:8px;border-radius:99px;background:var(--bg3);overflow:hidden}
+.rev-bar .fill{height:100%;border-radius:99px;background:var(--grad)}
+.rev-bar .pct{width:38px;text-align:right}
+.rev-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem;max-width:900px}
+.rev-card{padding:1.4rem;border-radius:var(--r-m);border:1px solid var(--line);background:var(--bg2);display:flex;flex-direction:column;gap:.8rem;transition:.2s}
+.rev-card:hover{transform:translateY(-4px);border-color:var(--line2)}
+.rev-card .stars{font-size:.9rem}
+.rev-card p{font-size:.88rem;color:var(--mut);flex:1}
+.rev-who{display:flex;align-items:center;gap:.7rem}
+.rev-ava{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.85rem;color:#05060d}
+.rev-who b{display:block;font-size:.88rem}
+.rev-who span{font-size:.74rem;color:var(--dim)}
+.verified{margin-left:auto;font-size:.66rem;font-weight:800;color:var(--green);border:1px solid rgba(47,212,143,.4);padding:.2rem .55rem;border-radius:99px;white-space:nowrap}
+#related{background:radial-gradient(50% 60% at 90% 20%,rgba(255,61,154,.08),transparent 60%),var(--bg1);border-block:1px solid var(--line)}
+.rel-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.card{position:relative;border-radius:var(--r-m);border:1px solid var(--line);background:var(--bg2);overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,border-color .22s,box-shadow .22s;animation:cardIn .5s both}
+.card:hover{transform:translateY(-6px);border-color:var(--line2);box-shadow:var(--shadow)}
+.card-art{position:relative;aspect-ratio:1/.8;display:flex;align-items:center;justify-content:center;background:radial-gradient(70% 90% at 50% 100%,var(--art-glow,rgba(139,92,246,.2)),transparent 70%),var(--bg3);overflow:hidden}
+.card-art svg{width:60%;filter:drop-shadow(0 14px 22px rgba(0,0,0,.45));transition:transform .3s}
+.card:hover .card-art svg{transform:scale(1.07) rotate(-2deg)}
+.card-body{padding:1rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.card-brand{font-size:.68rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.card-name{font-family:var(--fd);font-size:.98rem;font-weight:700;line-height:1.25}
+.card-name a:hover{color:var(--cyan)}
+.card-rate{font-size:.76rem;color:var(--amber);font-weight:700}
+.card-rate span{color:var(--dim);font-weight:500}
+.card-price{display:flex;align-items:baseline;gap:.5rem;margin-top:.1rem}
+.card-price b{font-family:var(--fd);font-size:1.15rem;color:var(--amber);font-weight:700}
+.card-price s{font-size:.8rem;color:var(--dim)}
+.add-btn{margin-top:.55rem;width:100%;padding:.65rem;border-radius:12px;background:rgba(34,211,238,.1);border:1.5px solid rgba(34,211,238,.35);color:var(--cyan);font-weight:700;font-size:.85rem;display:flex;align-items:center;justify-content:center;gap:.5rem;transition:.18s}
+.add-btn:hover{background:var(--grad);color:#05060d;border-color:transparent}
+.add-btn.added{background:var(--green);border-color:transparent;color:#03210f}
+.add-btn[disabled]{opacity:.4;cursor:not-allowed}
+.add-btn[disabled]:hover{background:rgba(34,211,238,.1);color:var(--cyan);border-color:rgba(34,211,238,.35)}
+#faq{background:var(--bg0)}
+.faq-wrap{max-width:780px;margin-inline:auto}
+.faq-item{border:1px solid var(--line);border-radius:var(--r-m);background:var(--bg2);margin-bottom:.8rem;overflow:hidden;transition:border-color .2s}
+.faq-item.open{border-color:rgba(34,211,238,.4)}
+.faq-q{width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.15rem 1.3rem;font-size:.98rem;font-weight:700;text-align:left;color:var(--ink)}
+.faq-q .pm{flex:none;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;color:var(--cyan);font-size:1rem;transition:.25s}
+.faq-item.open .pm{transform:rotate(45deg);background:var(--grad);color:#05060d;border-color:transparent}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 1.3rem 1.25rem;font-size:.9rem;color:var(--mut)}
+.faq-a a{color:var(--cyan);font-weight:600}
+.cta-banner{position:relative;overflow:hidden;border-radius:var(--r-l);padding:3rem 2.4rem;background:var(--grad);color:#05060d;display:flex;align-items:center;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+.cta-banner::before{content:"";position:absolute;width:340px;height:340px;border-radius:50%;background:rgba(255,255,255,.18);filter:blur(70px);top:-140px;right:-80px}
+.cta-banner h2{font-size:clamp(1.6rem,3.2vw,2.3rem);position:relative}
+.cta-banner p{font-weight:600;opacity:.85;position:relative;margin-top:.4rem}
+.cta-actions{display:flex;gap:.8rem;flex-wrap:wrap;position:relative}
+.notfound{position:relative;text-align:center;padding:3rem 1rem 4rem;max-width:860px;margin-inline:auto}
+.notfound .big{font-size:4rem;margin-bottom:1rem}
+.notfound h1{font-size:clamp(1.8rem,4vw,2.8rem);margin-bottom:.7rem}
+.notfound p{color:var(--mut);margin-bottom:1.8rem}
+.nf-search{display:flex;align-items:center;gap:.6rem;background:var(--bg2);border:1.5px solid var(--line);border-radius:14px;padding:.8rem 1.1rem;max-width:460px;margin:0 auto 2rem;transition:.2s}
+.nf-search:focus-within{border-color:var(--cyan);box-shadow:0 0 0 4px rgba(34,211,238,.12)}
+.nf-search input{flex:1;background:none;border:none;color:var(--ink);font-size:.95rem;outline:none}
+.nf-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:left}
+footer{background:var(--bg0);border-top:1px solid var(--line);padding:3.4rem 0 0;margin-top:4rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2.4rem;padding-bottom:2.4rem}
+.foot-grid p{font-size:.85rem;color:var(--mut);margin-top:.9rem;max-width:32ch}
+.foot-h{font-family:var(--fd);font-size:.85rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin-bottom:1.1rem}
+.foot-links{list-style:none;display:flex;flex-direction:column;gap:.55rem}
+.foot-links a{font-size:.9rem;color:var(--mut);transition:.15s}
+.foot-links a:hover{color:var(--cyan);padding-left:4px}
+.foot-contact li{display:flex;gap:.6rem;align-items:flex-start;font-size:.88rem;color:var(--mut)}
+.age-chip{display:inline-flex;align-items:center;gap:.5rem;margin-top:1.1rem;padding:.4rem .9rem;border-radius:99px;border:1.5px solid rgba(255,93,108,.5);color:var(--red);font-weight:800;font-size:.8rem}
+.pay-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.1rem}
+.pay{font-size:.7rem;font-weight:800;padding:.35rem .7rem;border-radius:8px;border:1px solid var(--line2);color:var(--mut)}
+.pay.cod{color:var(--green);border-color:rgba(47,212,143,.4)}.pay.bk{color:#ff4f9a;border-color:rgba(255,79,154,.4)}.pay.ng{color:var(--amber);border-color:rgba(255,181,71,.4)}
+.foot-bottom{border-top:1px solid var(--line);padding:1.3rem 0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:var(--dim)}
+.foot-warning{background:rgba(255,93,108,.07);border-top:1px solid rgba(255,93,108,.25);padding:.9rem 0;font-size:.76rem;color:#d98a93;text-align:center}
+#cartScrim{position:fixed;inset:0;background:rgba(4,4,9,.7);backdrop-filter:blur(4px);opacity:0;pointer-events:none;transition:opacity .3s;z-index:120}
+#cartScrim.show{opacity:1;pointer-events:auto}
+#cartDrawer{position:fixed;top:0;right:0;bottom:0;z-index:130;width:min(420px,100%);background:var(--bg1);border-left:1px solid var(--line2);display:flex;flex-direction:column;transform:translateX(105%);transition:transform .38s cubic-bezier(.32,.72,.24,1);box-shadow:-30px 0 80px rgba(0,0,0,.5)}
+#cartDrawer.open{transform:translateX(0)}
+.drawer-head{display:flex;align-items:center;justify-content:space-between;padding:1.2rem 1.4rem;border-bottom:1px solid var(--line)}
+.drawer-head b{font-family:var(--fd);font-size:1.15rem}
+.drawer-head b span{color:var(--cyan)}
+.close-x{width:38px;height:38px;border-radius:11px;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:1.05rem;color:var(--mut);transition:.18s}
+.close-x:hover{color:var(--red);border-color:rgba(255,93,108,.5);transform:rotate(90deg)}
+#cartItems{flex:1;overflow-y:auto;padding:1rem 1.4rem;display:flex;flex-direction:column;gap:.9rem}
+.cart-line{display:flex;gap:.85rem;padding:.85rem;border-radius:var(--r-s);border:1px solid var(--line);background:var(--bg2);animation:cardIn .3s both}
+.cart-thumb{flex:none;width:58px;height:58px;border-radius:10px;background:var(--bg3);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.cart-thumb svg{width:80%;height:80%}
+.cart-info{flex:1;min-width:0}
+.cart-info b{display:block;font-size:.86rem;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cart-info .nic{font-size:.72rem;color:var(--dim)}
+.cart-info .price{font-size:.85rem;color:var(--amber);font-weight:700;margin-top:.15rem}
+.cart-side{display:flex;flex-direction:column;align-items:flex-end;justify-content:space-between}
+.rm-btn{color:var(--dim);font-size:.95rem;padding:2px 6px;border-radius:7px;transition:.15s}
+.rm-btn:hover{color:var(--red);background:rgba(255,93,108,.12)}
+.cart-side .qty{border-radius:9px}
+.cart-side .qty button{width:26px;height:26px;min-height:26px;font-size:.95rem}
+.cart-side .qty output{min-width:26px;font-size:.82rem}
+#cartEmpty{flex:1;display:none;flex-direction:column;align-items:center;justify-content:center;gap:.9rem;text-align:center;padding:2rem}
+#cartEmpty.show{display:flex}
+#cartEmpty .big{font-size:3rem;opacity:.7}
+#cartEmpty p{color:var(--mut);font-size:.92rem}
+.drawer-foot{border-top:1px solid var(--line);padding:1.2rem 1.4rem;display:flex;flex-direction:column;gap:.75rem;background:var(--bg2)}
+.sub-row{display:flex;justify-content:space-between;align-items:baseline}
+.sub-row span{color:var(--mut);font-size:.9rem}
+.sub-row b{font-family:var(--fd);font-size:1.5rem;color:var(--amber)}
+.cod-note{font-size:.76rem;color:var(--dim);display:flex;gap:.45rem;align-items:center}
+.cod-note .dot{width:7px;height:7px;border-radius:50%;background:var(--green);flex:none}
+.drawer-btns{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+#clearCart{align-self:center;font-size:.76rem;color:var(--dim);font-weight:600;padding:.2rem .6rem;border-radius:7px}
+#clearCart:hover{color:var(--red);background:rgba(255,93,108,.1)}
+#ageGate{position:fixed;inset:0;z-index:220;display:none;align-items:center;justify-content:center;padding:1.2rem;background:rgba(5,5,10,.82);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+#ageGate.show{display:flex}
+.age-panel{width:min(460px,100%);background:var(--bg1);border:1px solid var(--line2);border-radius:var(--r-l);padding:2.6rem 2.2rem;text-align:center;position:relative;overflow:hidden;animation:cardIn .45s cubic-bezier(.2,1.4,.4,1)}
+.age-panel::before{content:"";position:absolute;top:-90px;left:50%;transform:translateX(-50%);width:280px;height:180px;background:var(--grad);filter:blur(80px);opacity:.4}
+.age-panel .logo{justify-content:center;margin-bottom:1.4rem;position:relative}
+.age-18{width:76px;height:76px;margin:0 auto 1.2rem;border-radius:50%;border:2.5px solid var(--magenta);display:flex;align-items:center;justify-content:center;font-family:var(--fd);font-size:1.6rem;font-weight:700;color:var(--magenta);box-shadow:0 0 34px rgba(255,61,154,.35);position:relative}
+.age-panel h2{font-size:1.5rem;margin-bottom:.6rem;position:relative}
+.age-panel p{font-size:.9rem;color:var(--mut);margin-bottom:1.7rem;position:relative}
+.age-btns{display:flex;flex-direction:column;gap:.65rem;position:relative}
+.age-legal{font-size:.7rem;color:var(--dim);margin-top:1.3rem;position:relative}
+#toasts{position:fixed;bottom:1.3rem;right:1.3rem;z-index:300;display:flex;flex-direction:column;gap:.6rem;max-width:min(360px,calc(100vw - 2.6rem))}
+.toast{display:flex;align-items:center;gap:.7rem;padding:.85rem 1.1rem;border-radius:14px;background:rgba(16,16,28,.95);backdrop-filter:blur(12px);border:1px solid var(--line2);font-size:.87rem;font-weight:600;box-shadow:var(--shadow);animation:toastIn .35s cubic-bezier(.2,1.4,.4,1)}
+.toast.out{animation:toastOut .3s forwards}
+@keyframes toastIn{from{opacity:0;transform:translateX(60px)}to{opacity:1;transform:translateX(0)}}
+@keyframes toastOut{to{opacity:0;transform:translateX(60px)}}
+.toast .t-ico{flex:none;width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:800}
+.toast.success .t-ico{background:rgba(47,212,143,.2);color:var(--green)}
+.toast.info .t-ico{background:rgba(34,211,238,.2);color:var(--cyan)}
+.toast.warn .t-ico{background:rgba(255,181,71,.2);color:var(--amber)}
+.toast .t-act{margin-left:auto;flex:none;color:var(--cyan);font-weight:800;font-size:.8rem;padding:.3rem .7rem;border-radius:8px;border:1px solid rgba(34,211,238,.4)}
+#waFab{position:fixed;left:1.3rem;bottom:1.3rem;z-index:90;width:56px;height:56px;border-radius:50%;background:#1fbf5f;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 34px -8px rgba(31,191,95,.6);transition:.2s}
+#waFab:hover{transform:translateY(-4px) scale(1.06)}
+#waFab::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid rgba(31,191,95,.5);animation:fabPulse 2.4s infinite}
+@keyframes fabPulse{0%{transform:scale(.85);opacity:1}100%{transform:scale(1.35);opacity:0}}
+.mobile-buy{position:fixed;left:0;right:0;bottom:0;z-index:95;display:none;align-items:center;gap:.9rem;padding:.8rem 4%;background:rgba(10,10,17,.96);backdrop-filter:blur(18px);border-top:1px solid var(--line2);transform:translateY(110%);transition:transform .3s;padding-bottom:calc(.8rem + env(safe-area-inset-bottom))}
+.mobile-buy.show{transform:none}
+.mobile-buy .mb-info{flex:1;min-width:0}
+.mobile-buy b{display:block;font-size:.85rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mobile-buy span{font-size:.95rem;color:var(--amber);font-weight:800;font-family:var(--fd)}
+.mobile-buy .btn{flex:none}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.3,1);transition-delay:var(--d,0s)}
+.reveal.in{opacity:1;transform:none}
+@media (max-width:1024px){
+  .product-grid{grid-template-columns:1fr;gap:1.8rem}
+  .gallery{position:static}
+  .rel-grid{grid-template-columns:repeat(2,1fr)}
+  .nf-grid{grid-template-columns:repeat(2,1fr)}
+  .feature-list{grid-template-columns:1fr}
+  .ship-grid{grid-template-columns:1fr}
+  .rev-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  .nav-links{display:none}
+  #menuBtn{display:inline-flex}
+  .nav-cta .wa-desk{display:none}
+  .nav{gap:.8rem}
+  .nav-cta{margin-left:auto}
+  .mobile-buy{display:flex}
+  #waFab{bottom:88px}
+  #toasts{bottom:88px}
+  footer{padding-bottom:76px}
+  .rev-summary{grid-template-columns:1fr;gap:1.2rem;text-align:center}
+  .rev-bars{text-align:left}
+}
+@media (max-width:640px){
+  :root{--header-h:100px}
+  .ann{font-size:.7rem}
+  .buybox{padding:1.5rem 1.3rem}
+  .buy-row{flex-wrap:wrap}
+  .buy-row .qty{width:100%;justify-content:center}
+  .buy-row .qty button{flex:1}
+  .buy-row .btn{width:100%}
+  .meta-grid{grid-template-columns:1fr}
+  .rel-grid{grid-template-columns:1fr 1fr;gap:.8rem}
+  .nf-grid{grid-template-columns:1fr 1fr;gap:.8rem}
+  .cta-banner{padding:2rem 1.4rem}
+  .foot-grid{grid-template-columns:1fr;gap:2rem}
+  .sec{padding:3rem 0}
+  .thumbs{gap:.5rem}
+  .drawer-btns{grid-template-columns:1fr}
+  .spec-table th,.spec-table td{padding:.75rem .9rem;font-size:.84rem}
+}
+@media (max-width:380px){
+  .rel-grid{grid-template-columns:1fr}
+  .nf-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none}
+}
+</style>
 </head>
 <body>
-  <div id="page-loader"><div class="loader-ring"></div></div>
+<a class="skip" href="#productRoot">Skip to product</a>
 
-  <header class="site-header">
-    <div class="wrap navbar">
-      <div class="nav-left">
-        <button class="icon-btn" id="menu-btn" aria-label="Open categories">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg>
-        </button>
-        <button class="icon-btn" id="search-btn" aria-label="Search products">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
-        </button>
-      </div>
-      <a href="/" class="logo logo-image" aria-label="cloudStr home"><img src="/assets/cloudstr-logo.svg" alt="cloudStr" width="160" height="40" /></a>
-      <div class="nav-right">
-        <a href="/cart.html" class="icon-btn" aria-label="Cart">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3h2l2.4 12.4a2 2 0 0 0 2 1.6h7.2a2 2 0 0 0 2-1.6L21 8H6"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
-          <span class="count-badge" id="cart-count" style="display:none;">0</span>
-        </a>
-      </div>
+<div id="ageGate" role="dialog" aria-modal="true" aria-labelledby="ageTitle">
+  <div class="age-panel">
+    <div class="logo">
+      <svg width="34" height="34" viewBox="0 0 48 48" fill="none" aria-hidden="true"><defs><linearGradient id="lgA" x1="0" y1="0" x2="48" y2="48"><stop stop-color="#22d3ee"/><stop offset=".55" stop-color="#8b5cf6"/><stop offset="1" stop-color="#ff3d9a"/></linearGradient></defs><path d="M14 34a8 8 0 0 1-1.2-15.9A11 11 0 0 1 34 15.6 9 9 0 0 1 36 34H14Z" stroke="url(#lgA)" stroke-width="3" stroke-linejoin="round"/><path d="M18 40h12M22 44h8" stroke="url(#lgA)" stroke-width="3" stroke-linecap="round"/></svg>
+      cloud<b>Str</b>
     </div>
-  </header>
+    <div class="age-18">18+</div>
+    <h2 id="ageTitle">Are you 18 or older?</h2>
+    <p>cloudStr sells vaping products containing nicotine. You must be at least 18 years old to enter this store. Nicotine is an addictive chemical.</p>
+    <div class="age-btns">
+      <button class="btn btn-p" id="ageYes">Yes, I am 18 or older</button>
+      <button class="btn btn-o" id="ageNo">No, I am under 18</button>
+    </div>
+    <p class="age-legal">By entering you agree to our <a href="/terms.html" style="color:var(--cyan)">Terms</a> &amp; <a href="/privacy.html" style="color:var(--cyan)">Privacy Policy</a>.</p>
+  </div>
+</div>
 
-  <main class="product-main">
-    <div class="wrap">
-      <nav aria-label="Breadcrumb" class="breadcrumb">
-        <ol>
-          <li><a href="/">Home</a></li>
-          <li><a href="/shop">Shop</a></li>
-          <li aria-current="page" id="breadcrumb-product">Product</li>
-        </ol>
+<header id="siteHeader">
+  <div class="ann">🚚 Cash on Delivery all over Bangladesh &nbsp;•&nbsp; 18+ only &nbsp;•&nbsp; WhatsApp: <a href="https://wa.me/8801870034368" target="_blank" rel="noopener">01870-034368</a></div>
+  <div class="nav-wrap">
+    <div class="container nav">
+      <a class="logo" href="/" aria-label="cloudStr home">
+        <svg width="32" height="32" viewBox="0 0 48 48" fill="none" aria-hidden="true"><defs><linearGradient id="lgH" x1="0" y1="0" x2="48" y2="48"><stop stop-color="#22d3ee"/><stop offset=".55" stop-color="#8b5cf6"/><stop offset="1" stop-color="#ff3d9a"/></linearGradient></defs><path d="M14 34a8 8 0 0 1-1.2-15.9A11 11 0 0 1 34 15.6 9 9 0 0 1 36 34H14Z" stroke="url(#lgH)" stroke-width="3" stroke-linejoin="round"/><path d="M18 40h12M22 44h8" stroke="url(#lgH)" stroke-width="3" stroke-linecap="round"/></svg>
+        cloud<b>Str</b>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="/">Home</a>
+        <a href="/shop.html" class="active">Shop</a>
+        <a href="#details">Details</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#faq">FAQ</a>
+        <a href="/track-order.html">Track Order</a>
       </nav>
-
-      <div id="product-content" class="product-detail">
-        <!-- Product content will be loaded here -->
+      <div class="nav-cta">
+        <a class="icon-btn wa-desk" href="https://wa.me/8801870034368" target="_blank" rel="noopener" aria-label="Order on WhatsApp">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="#1fbf5f" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .1-1.6-.1-.4-.1-.9-.3-1.5-.5-2.6-1.1-4.3-3.8-4.4-4-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.7.3.2.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 .9c.3.2.5.2.6.4 0 .1 0 .7-.2 1.4Z"/></svg>
+        </a>
+        <button class="icon-btn" id="cartBtn" aria-label="Open cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1.6"/><circle cx="19" cy="21" r="1.6"/><path d="M2 3h3l2.6 12.6a1.5 1.5 0 0 0 1.5 1.2h9.7a1.5 1.5 0 0 0 1.5-1.2L22 7H6"/></svg>
+          <span id="cartCount" hidden>0</span>
+        </button>
+        <button class="icon-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu"><span class="bars"><span></span><span></span><span></span></span></button>
       </div>
     </div>
-  </main>
+  </div>
+</header>
+<div id="menuScrim"></div>
+<nav id="mobileMenu" aria-label="Mobile">
+  <a href="/">Home</a>
+  <a href="/shop.html">Shop</a>
+  <a href="#details">Details</a>
+  <a href="#reviews">Reviews</a>
+  <a href="#faq">FAQ</a>
+  <a href="/track-order.html">Track Order</a>
+  <a href="/about.html">About Us</a>
+  <a href="/contact.html">Contact</a>
+  <a href="https://wa.me/8801870034368" target="_blank" rel="noopener" style="color:#2fd48f">💬 Order on WhatsApp</a>
+</nav>
 
-  <footer class="site-footer">
-    <div class="wrap">
-      <div class="footer-bottom">
-        © 2026 cloudStr. 18+ only. Nicotine is an addictive substance.
-      </div>
+<main id="productRoot"></main>
+
+<footer>
+  <div class="container foot-grid">
+    <div>
+      <a class="logo" href="/">
+        <svg width="30" height="30" viewBox="0 0 48 48" fill="none" aria-hidden="true"><defs><linearGradient id="lgF" x1="0" y1="0" x2="48" y2="48"><stop stop-color="#22d3ee"/><stop offset=".55" stop-color="#8b5cf6"/><stop offset="1" stop-color="#ff3d9a"/></linearGradient></defs><path d="M14 34a8 8 0 0 1-1.2-15.9A11 11 0 0 1 34 15.6 9 9 0 0 1 36 34H14Z" stroke="url(#lgF)" stroke-width="3" stroke-linejoin="round"/><path d="M18 40h12M22 44h8" stroke="url(#lgF)" stroke-width="3" stroke-linecap="round"/></svg>
+        cloud<b>Str</b>
+      </a>
+      <p>Bangladesh's trusted source for authentic vape devices and e-liquids. Honest BDT prices, Cash on Delivery, nationwide.</p>
+      <span class="age-chip">🔞 STRICTLY 18+ ONLY</span>
+      <div class="pay-row"><span class="pay cod">COD</span><span class="pay bk">bKash</span><span class="pay ng">Nagad</span></div>
     </div>
-  </footer>
+    <div>
+      <div class="foot-h">Shop</div>
+      <ul class="foot-links">
+        <li><a href="/shop.html">All Products</a></li>
+        <li><a href="/#shop">Bestsellers</a></li>
+        <li><a href="/product/elf-bar-bc5000">Elf Bar BC5000</a></li>
+        <li><a href="/product/vaporesso-xros-4">Vaporesso XROS 4</a></li>
+        <li><a href="/product/uwell-caliburn-g3">Caliburn G3</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="foot-h">Support</div>
+      <ul class="foot-links">
+        <li><a href="/track-order.html">Track Order</a></li>
+        <li><a href="/shipping.html">Shipping Policy</a></li>
+        <li><a href="/returns.html">Returns &amp; Refunds</a></li>
+        <li><a href="/about.html">About Us</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+        <li><a href="/privacy.html">Privacy Policy</a></li>
+        <li><a href="/terms.html">Terms of Service</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="foot-h">Get in touch</div>
+      <ul class="foot-links foot-contact">
+        <li><span>📞</span><a href="tel:+8801870034368">+880 1870-034368</a></li>
+        <li><span>💬</span><a href="https://wa.me/8801870034368" target="_blank" rel="noopener">WhatsApp order &amp; support</a></li>
+        <li><span>🕙</span><span>Every day, 10:00 AM – 10:00 PM</span></li>
+        <li><span>📍</span><span>Dhaka, Bangladesh — delivering nationwide</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container foot-bottom">
+    <span>© <span id="year">2026</span> cloudStr. All rights reserved.</span>
+    <span>Made in Bangladesh 🇧🇩</span>
+  </div>
+  <div class="foot-warning"><div class="container">⚠️ WARNING: Products sold on this site contain nicotine, an addictive chemical. Sale to persons under 18 is strictly prohibited. Vaping products are intended for adult smokers only.</div></div>
+</footer>
 
-  <script src="/js/site-config.js"></script>
-  <script src="/js/products.js"></script>
-  <script src="/js/cart.js"></script>
-  <script src="/js/product-seo.js"></script>
-  <script>
-    // Load product and trigger SEO update
-    async function loadProduct() {
-      const slug = window.location.pathname.split('/product/')[1];
-      if (!slug) return;
+<div id="cartScrim"></div>
+<aside id="cartDrawer" role="dialog" aria-modal="true" aria-label="Shopping cart">
+  <div class="drawer-head"><b>Your Cart <span id="drawerCount">(0)</span></b><button class="close-x" id="cartClose" aria-label="Close cart">✕</button></div>
+  <div id="cartItems"></div>
+  <div id="cartEmpty"><div class="big">🛒</div><p>Your cart is empty.<br>Grab a bestseller — COD available!</p><a class="btn btn-p btn-sm" href="/shop.html">Browse products</a></div>
+  <div class="drawer-foot" id="cartFoot">
+    <div class="sub-row"><span>Subtotal</span><b id="cartSubtotal">৳0</b></div>
+    <div class="cod-note"><span class="dot"></span>Delivery &amp; COD confirmed at checkout — no advance needed.</div>
+    <div class="drawer-btns"><a class="btn btn-p" id="checkoutBtn" href="/checkout.html">Checkout →</a><button class="btn btn-wa" id="waCheckout">💬 WhatsApp</button></div>
+    <button id="clearCart">Clear cart</button>
+  </div>
+</aside>
 
-      try {
-        const products = await window.Products.getAll();
-        const product = products.find(p => p.slug === slug);
-        
-        if (product) {
-          window.currentProduct = product;
-          window.dispatchEvent(new CustomEvent('productDataLoaded', { 
-            detail: { product } 
-          }));
-          
-          // Update breadcrumb
-          document.getElementById('breadcrumb-product').textContent = product.name;
-          
-          // Render product (your existing product rendering logic)
-          renderProduct(product);
-        }
-      } catch (error) {
-        console.error('Error loading product:', error);
-      }
-    }
+<div class="mobile-buy" id="mobileBuy">
+  <div class="mb-info"><b id="mbName">Product</b><span id="mbPrice">৳0</span></div>
+  <button class="btn btn-p btn-sm" id="mbAdd">Add to Cart</button>
+</div>
 
-    function renderProduct(product) {
-      const container = document.getElementById('product-content');
-      const image = product.image || product.images?.[0] || '/assets/cloudstr-og.png';
-      
-      container.innerHTML = `
-        <div class="product-grid-detail">
-          <div class="product-images">
-            <img src="${image}" alt="${product.name}" width="600" height="600" loading="eager">
-          </div>
-          <div class="product-info">
-            <h1>${product.name}</h1>
-            <div class="product-price">৳${product.price}</div>
-            <div class="product-description">${product.description || ''}</div>
-            <button class="btn btn-primary" onclick="addToCart('${product.id}')">Add to Cart</button>
-          </div>
-        </div>
-      `;
-    }
+<div id="toasts" aria-live="polite"></div>
+<a id="waFab" href="https://wa.me/8801870034368?text=Hi%20cloudStr!%20I%20have%20a%20question." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="#04140b" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .1-1.6-.1-.4-.1-.9-.3-1.5-.5-2.6-1.1-4.3-3.8-4.4-4-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.7.3.2.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2 .9c.3.2.5.2.6.4 0 .1 0 .7-.2 1.4Z"/></svg>
+</a>
 
-    loadProduct();
-  </script>
+<script>
+(function(){
+'use strict';
+var BASE='https://cloudstr.vercel.app';
+var WA='https://wa.me/8801870034368';
+var CART_KEY='cloudstr_cart';
+var CAT_META={disposable:{label:'Disposables'},pod:{label:'Pod Kits & Mods'},'nic-salt':{label:'Nic Salts'},'e-liquid':{label:'E-Liquids'}};
+var PRODUCTS=[
+ {slug:'elf-bar-bc5000',brand:'Elf Bar',name:'BC5000 Rechargeable Disposable',cat:'disposable',price:1450,old:1650,rating:4.9,reviews:214,spec:'5000 puffs • 13ml • USB-C',nics:['5% (50mg)','2% (20mg)'],badge:'best',hue:190,stock:24,tags:'elfbar bc5000 disposable rechargeable',desc:'The world-famous BC5000 — 5000 puffs of smooth mesh-coil flavour, rechargeable via USB-C so nothing goes to waste.',specs:['5000 Puffs','13ml E-liquid','650mAh USB-C','Mesh Coil'],long:'The Elf Bar BC5000 is the disposable that set the global standard. A 13ml reservoir paired with a rechargeable 650mAh battery means you experience every last millilitre of flavour, while the mesh coil keeps output consistent from first draw to last. The compact shell fits any pocket, and the draw-activated firing means zero buttons, zero settings — just inhale. Every unit we ship carries Elf Bar\'s scratch-code authenticity label so you can verify it yourself before opening.',features:[['5000 verified puffs','Long-life reservoir with USB-C top-up so nothing is wasted.'],['Dual mesh coil','Even heating for dense, consistent flavour across the full life.'],['Draw activated','No buttons or menus — inhale to vape, perfect for switching smokers.'],['Scratch-code verified','Check the Elf Bar security label yourself before you open it.']]},
+ {slug:'vaporesso-xros-4',brand:'Vaporesso',name:'XROS 4 Pod Kit',cat:'pod',price:2950,old:3300,rating:4.8,reviews:167,spec:'1000mAh • 2ml • adjustable airflow',nics:['Kit only'],badge:'best',hue:265,stock:15,tags:'xros vaporesso pod kit refillable',desc:'Vaporesso\'s finest refillable pod — precise airflow control, COREX 2.0 coil tech and a battery that easily lasts the day.',specs:['1000mAh','2ml Pod','COREX 2.0','Airflow Slider'],long:'The XROS 4 refines everything that made the series a benchmark. A physical airflow slider lets you dial from a tight cigarette-style draw to an airy restricted lung hit, while COREX 2.0 coil technology extracts noticeably more flavour from your nic salts. The 1000mAh cell comfortably covers a full day for most vapers, and the top-fill pod design means no mess and no coil swapping headaches. Built from zinc alloy with a soft-touch finish, it feels like a device worth keeping.',features:[['Adjustable airflow slider','Go from tight MTL to airy RDL with one precise movement.'],['COREX 2.0 coils','Improved wicking and flavour reproduction from your salts.'],['1000mAh battery','A full day of typical use, charged via USB-C.'],['Top-fill pods','Clean refills without removing the pod from the device.']]},
+ {slug:'elf-bar-600-v2',brand:'Elf Bar',name:'600 V2 Disposable',cat:'disposable',price:650,old:0,rating:4.7,reviews:189,spec:'600 puffs • 2ml • slim',nics:['2% (20mg)'],badge:'',hue:150,stock:40,tags:'elfbar 600 disposable slim starter',desc:'The classic slim disposable, upgraded. Perfect pocket size and consistent flavour from first puff to last.',specs:['600 Puffs','2ml E-liquid','Slim Body','Draw Activated'],long:'The Elf Bar 600 V2 is the easiest entry point into vaping. Slimmer than a pen and lighter than most lighters, it disappears into a pocket and delivers a smooth, satisfying 20mg nicotine salt draw with no setup whatsoever. The V2 revision improves airflow consistency and flavour stability over the original, making it a reliable everyday carry or a low-commitment way to test whether vaping works for you.',features:[['Truly pocketable','Slimmer and lighter than the average pen.'],['Zero setup','Pre-filled and pre-charged — open and inhale.'],['Smooth 20mg salt','Satisfying throat hit without harshness.'],['Consistent V2 airflow','Revised internals for a steadier draw.']]},
+ {slug:'lost-mary-bm600',brand:'Lost Mary',name:'BM600 Disposable',cat:'disposable',price:700,old:850,rating:4.8,reviews:156,spec:'600 puffs • 2ml • triangle grip',nics:['2% (20mg)','5% (50mg)'],badge:'sale',hue:320,stock:4,tags:'lost mary bm600 disposable',desc:'The iconic triangle-bodied BM600 — silky draw, bold flavours and a grip that feels made for your hand.',specs:['600 Puffs','2ml E-liquid','550mAh','Triangle Body'],long:'Lost Mary\'s BM600 became a cult favourite for good reason. The triangular shell sits naturally between your fingers, the draw is exceptionally smooth, and the flavour lineup leans bold and fruity without becoming cloying. At 600 puffs it is the ideal size for a weekend or a night out, and the 550mAh battery is tuned to outlast the liquid so you never get a dry hit. Available in both 20mg and 50mg strengths.',features:[['Ergonomic triangle body','Sits naturally in the hand and stands out visually.'],['Silky smooth draw','Tuned airflow for a genuinely refined inhale.'],['Bold flavour lineup','Fruit-forward blends that stay balanced.'],['Two strengths','Choose 20mg for lighter use or 50mg for a stronger hit.']]},
+ {slug:'uwell-caliburn-g3',brand:'Uwell',name:'Caliburn G3 Pod Kit',cat:'pod',price:2450,old:0,rating:4.8,reviews:142,spec:'900mAh • 2.5ml • Pro-FOCS',nics:['Kit only'],badge:'new',hue:205,stock:18,tags:'caliburn uwell g3 pod refillable',desc:'The Caliburn legend continues — Pro-FOCS flavour, top-fill pods and 25W of clean, consistent power.',specs:['900mAh','2.5ml Pod','25W Max','Top Fill'],long:'Uwell\'s Caliburn line has earned its reputation on flavour, and the G3 is the most refined version yet. Pro-FOCS flavour technology layered over improved coil geometry produces a noticeably richer vape from the same liquid you already use. The 2.5ml top-fill pod is easy to live with, 25W output is plenty for nic salts, and the 900mAh battery keeps the whole package slim. If you want a refillable pod that prioritises taste above everything, this is it.',features:[['Pro-FOCS flavour','Uwell\'s signature flavour system, further refined.'],['2.5ml top-fill pod','Generous capacity with clean, simple refills.'],['25W clean output','Ideal power range for nicotine salt liquids.'],['Slim 900mAh cell','All-day pod vaping without bulk.']]},
+ {slug:'voopoo-argus-p2',brand:'VOOPOO',name:'Argus P2 Pod Kit',cat:'pod',price:2850,old:3100,rating:4.7,reviews:98,spec:'1100mAh • 3ml • GENE.AI',nics:['Kit only'],badge:'new',hue:20,stock:12,tags:'voopoo argus p2 pod gene',desc:'Premium zinc-alloy body with the GENE.AI chip — smart power matching and a gorgeous HD display.',specs:['1100mAh','3ml Pod','GENE.AI Chip','HD Screen'],long:'The Argus P2 is where premium build meets intelligent electronics. VOOPOO\'s GENE.AI chip reads your coil and automatically matches optimal wattage, so you get consistent performance without thinking about settings. The zinc-alloy chassis has real heft and a jewellery-grade finish, while the HD colour screen shows power, battery and puff data clearly. A 3ml pod and 1100mAh battery make it a genuine all-day device for vapers who appreciate craft.',features:[['GENE.AI smart chip','Automatic coil detection and optimal power matching.'],['Zinc-alloy chassis','Premium weight and a jewellery-grade finish.'],['HD colour display','Clear power, battery and puff information.'],['3ml / 1100mAh','Capacity and endurance for full-day use.']]},
+ {slug:'smok-nord-5',brand:'SMOK',name:'Nord 5 Pod Kit',cat:'pod',price:2650,old:0,rating:4.6,reviews:121,spec:'1800mAh • 5ml • 80W',nics:['Kit only'],badge:'',hue:0,stock:0,tags:'smok nord 5 pod big battery',desc:'A pod that thinks it\'s a mod — 80W output, huge 1800mAh battery and a 5ml pod for all-day vaping.',specs:['1800mAh','5ml Pod','80W Max','RPM 3 Coils'],long:'The Nord 5 blurs the line between pod and mod. With 80W of output, a 5ml pod and an 1800mAh battery, it delivers mod-level endurance in a pocketable form. RPM 3 coils open up both MTL and DTL styles, so you can run nic salts one day and freebase the next. It is the pick for heavy vapers who refuse to carry a bulky box mod but still want power and capacity in reserve.',features:[['80W maximum output','Mod-level power in a pod form factor.'],['1800mAh battery','Genuinely multi-day endurance for heavy use.'],['5ml pod capacity','Fewer refills through long days.'],['RPM 3 coil platform','Supports both MTL and DTL vaping styles.']]},
+ {slug:'geekvape-aegis-legend-2',brand:'GeekVape',name:'Aegis Legend 2 Mod Kit',cat:'pod',price:5450,old:5900,rating:4.9,reviews:76,spec:'Dual 18650 • IP68 • Z Sub-ohm',nics:['Kit only'],badge:'hot',hue:95,stock:7,tags:'geekvape aegis legend 2 l200 mod waterproof',desc:'The indestructible L200 — IP68 waterproof, dustproof and shockproof with the legendary Z Sub-ohm tank.',specs:['Dual 18650','IP68 Rated','200W Max','Z Sub-ohm Tank'],long:'The Aegis Legend 2 (L200) is built for people who are hard on their gear. IP68 certification means it survives water, dust and drops that would kill ordinary mods, and the revised chassis is noticeably lighter than the original Legend. Dual 18650 cells drive up to 200W through the acclaimed Z Sub-ohm tank, whose leak-resistant top airflow and mesh coils produce dense, clean flavour. If you work outdoors, travel, or simply break things, this is the mod to buy.',features:[['IP68 tri-proof build','Waterproof, dustproof and shockproof certified.'],['200W dual 18650','Serious power with user-replaceable cells.'],['Z Sub-ohm tank','Leak-resistant top airflow with mesh coils.'],['Lighter revised body','Meaningfully lighter than the original Legend.']]},
+ {slug:'nasty-salt-mango-30',brand:'Nasty',name:'Mango Nic Salt 30ml',cat:'nic-salt',price:850,old:0,rating:4.8,reviews:203,spec:'30ml • smooth throat hit',nics:['25mg','50mg'],badge:'',hue:45,stock:30,tags:'nasty mango nic salt 30ml fruit',desc:'Ripe, juicy mango with an icy finish — Nasty\'s best-selling salt, blended for pods and low-watt MTL.',specs:['30ml Bottle','50/50 VG/PG','Pod Ready','Icy Finish'],long:'Nasty\'s Mango is the fruit salt that converts people. Ripe, pulpy mango sweetness lands first, followed by a clean menthol exhale that keeps it refreshing rather than sugary. Blended at 50/50 VG/PG specifically for pod systems and low-wattage MTL devices, it wicks cleanly without flooding or gunking coils quickly. Available in 25mg and 50mg so you can match your previous smoking intensity.',features:[['Ripe pulpy mango','Authentic fruit sweetness, not candy artificiality.'],['Clean icy exhale','Menthol finish keeps it refreshing all day.'],['50/50 pod blend','Wicks cleanly in pods and MTL coils.'],['Two nicotine strengths','25mg or 50mg to match your needs.']]},
+ {slug:'pod-salt-tobacco-30',brand:'Pod Salt',name:'Core Tobacco Nic Salt 30ml',cat:'nic-salt',price:750,old:0,rating:4.7,reviews:88,spec:'30ml • classic tobacco',nics:['25mg','50mg'],badge:'',hue:30,stock:22,tags:'pod salt tobacco nic salt cigarette',desc:'Smooth, honest tobacco — the easiest switch for ex-smokers. No sweetness, just a clean classic hit.',specs:['30ml Bottle','50/50 VG/PG','MTL Ready','Classic Blend'],long:'Pod Salt Core Tobacco is deliberately unfashionable: no fruit, no ice, no dessert. It delivers a dry, honest tobacco note with a cigarette-like throat hit, which makes it the single easiest liquid for a smoker to switch to. The 50/50 blend is tuned for tight MTL pods, and the nicotine salt formulation keeps the hit smooth even at 50mg. If you have tried sweet liquids and bounced off vaping, start here.',features:[['No sweetness','Dry, classic tobacco for ex-smokers.'],['Cigarette-like hit','Throat feel designed to satisfy smokers.'],['Tight MTL friendly','Perfect in low-power pod systems.'],['Smooth salt nicotine','High strength without harshness.']]},
+ {slug:'dinner-lady-lemon-tart-60',brand:'Dinner Lady',name:'Lemon Tart E-Liquid 60ml',cat:'e-liquid',price:1650,old:1850,rating:4.9,reviews:174,spec:'60ml • 70/30 VG/PG',nics:['3mg','6mg'],badge:'sale',hue:55,stock:16,tags:'dinner lady lemon tart dessert eliquid 60ml',desc:'The award-winning lemon meringue pie — zesty citrus over buttery pastry. A dessert legend for a reason.',specs:['60ml Bottle','70/30 VG/PG','Award Winner','Sub-ohm Ready'],long:'Dinner Lady Lemon Tart is one of the most awarded e-liquids ever made, and it earns that reputation on every inhale. Bright, zesty lemon curd sits over a genuinely buttery pastry base with a soft meringue finish — a dessert profile that stays interesting rather than tiring. At 70/30 VG/PG it is built for sub-ohm tanks and produces thick, smooth clouds. Available in 3mg and 6mg for lung hitters.',features:[['Award-winning profile','Internationally recognised dessert benchmark.'],['Real lemon curd','Zesty citrus over buttery pastry, not candy lemon.'],['70/30 sub-ohm blend','Thick, smooth clouds in modern tanks.'],['60ml value bottle','Long-lasting size for daily vapers.']]},
+ {slug:'vampire-vape-heisenberg-60',brand:'Vampire Vape',name:'Heisenberg E-Liquid 60ml',cat:'e-liquid',price:1550,old:0,rating:4.8,reviews:151,spec:'60ml • menthol berry mix',nics:['3mg','6mg'],badge:'hot',hue:230,stock:5,tags:'vampire vape heisenberg menthol berry blue',desc:'The cult blue mystery — sweet berries slammed with an arctic menthol kick. You\'ll know it when you taste it.',specs:['60ml Bottle','70/30 VG/PG','Menthol Kick','Cult Classic'],long:'Heisenberg is the UK\'s most famous cult e-liquid, and its blue mystery profile is instantly recognisable once you have tasted it. Sweet mixed berries arrive first, then a powerful arctic menthol wave clears everything away. It is intensely refreshing, exceptionally moreish, and unlike anything else on the shelf. Blended at 70/30 for sub-ohm use in 3mg or 6mg, it is the pick for vapers who want a signature flavour rather than a generic fruit.',features:[['Iconic blue mystery','A cult profile you will recognise instantly.'],['Arctic menthol finish','Powerful, clean cooling after sweet berries.'],['70/30 sub-ohm blend','Built for modern tanks and cloud output.'],['Signature all-day vape','Distinctive enough to become your default.']]}
+];
+var REVIEWS=[
+ {name:'Tanvir Ahmed',city:'Dhaka',rating:5,text:'Ordered at 2 PM and it arrived next morning in Mirpur. Scratch code verified perfectly — completely genuine. Packaging was discreet and sealed.'},
+ {name:'Nusrat Jahan',city:'Chattogram',rating:5,text:'COD made this stress-free. Paid the courier at my door and the authenticity sticker was intact. Exactly what was described.'},
+ {name:'Mehedi Hasan',city:'Sylhet',rating:5,text:'WhatsApp support helped me choose without any sales pressure. Honest advice, fair BDT price, and delivery arrived when promised.'},
+ {name:'Sadia Rahman',city:'Rajshahi',rating:4,text:'Genuine product and careful packaging. Delivery to Rajshahi took three working days as stated. Would order again.'}
+];
+function $(id){return document.getElementById(id);}
+function tk(n){return '৳'+Number(n).toLocaleString('en-US');}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function bySlug(s){for(var i=0;i<PRODUCTS.length;i++)if(PRODUCTS[i].slug===s)return PRODUCTS[i];return null;}
+function store(k,v){try{localStorage.setItem(k,v);}catch(e){}}
+function read(k){try{return localStorage.getItem(k);}catch(e){return null;}}
+var lockCount=0;
+function lock(){lockCount++;document.body.classList.add('locked');}
+function unlock(){lockCount=Math.max(0,lockCount-1);if(!lockCount)document.body.classList.remove('locked');}
+function stars(r){var full=Math.round(r);return '★★★★★'.slice(0,full)+'☆☆☆☆☆'.slice(0,5-full);}
+function artSVG(p,uid,variant){
+ var h=p.hue,g='g'+uid+h+'v'+(variant||0);
+ var c1='hsl('+h+',92%,60%)',c2='hsl('+((h+45)%360)+',85%,48%)';
+ var glow='hsla('+h+',90%,55%,.35)';
+ var vb=(variant===2)?'52 34 96 132':'0 0 200 200';
+ var tr=(variant===1)?' transform="rotate(-9 100 100) translate(7 -2)"':'';
+ var defs='<defs><linearGradient id="'+g+'" x1="0" y1="0" x2="1" y2="1"><stop stop-color="'+c1+'"/><stop offset="1" stop-color="'+c2+'"/></linearGradient><linearGradient id="'+g+'s" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>';
+ var base='<ellipse cx="100" cy="182" rx="52" ry="8" fill="'+glow+'"/>';
+ var body='';
+ if(p.cat==='disposable'){
+  body='<rect x="86" y="18" width="28" height="26" rx="9" fill="#20202f"/><rect x="72" y="40" width="56" height="140" rx="20" fill="url(#'+g+')"/><rect x="72" y="40" width="56" height="140" rx="20" fill="none" stroke="#fff" stroke-opacity=".22"/><rect x="79" y="48" width="10" height="122" rx="5" fill="url(#'+g+'s)"/><rect x="90" y="86" width="20" height="36" rx="10" fill="#0a0a12" opacity=".5"/><circle cx="100" cy="164" r="4" fill="#fff" opacity=".9"/>';
+ }else if(p.cat==='pod'){
+  body='<rect x="82" y="16" width="36" height="34" rx="8" fill="#20202f"/><rect x="88" y="22" width="24" height="20" rx="5" fill="'+c1+'" opacity=".55"/><rect x="60" y="46" width="80" height="134" rx="22" fill="url(#'+g+')"/><rect x="60" y="46" width="80" height="134" rx="22" fill="none" stroke="#fff" stroke-opacity=".22"/><rect x="67" y="54" width="11" height="116" rx="5.5" fill="url(#'+g+'s)"/><circle cx="100" cy="96" r="10" fill="#0a0a12" opacity=".55"/><circle cx="100" cy="96" r="5" fill="'+c1+'"/><rect x="86" y="122" width="28" height="34" rx="8" fill="#0a0a12" opacity=".5"/><rect x="90" y="128" width="20" height="10" rx="3" fill="'+c1+'" opacity=".85"/>';
+ }else{
+  var tall=p.cat==='e-liquid',bh=tall?120:96,by=tall?62:86;
+  body='<rect x="88" y="'+(by-40)+'" width="24" height="26" rx="5" fill="#20202f"/><rect x="94" y="'+(by-16)+'" width="12" height="18" fill="#2a2a3c"/><rect x="66" y="'+by+'" width="68" height="'+bh+'" rx="16" fill="url(#'+g+')"/><rect x="66" y="'+by+'" width="68" height="'+bh+'" rx="16" fill="none" stroke="#fff" stroke-opacity=".22"/><rect x="73" y="'+(by+8)+'" width="10" height="'+(bh-18)+'" rx="5" fill="url(#'+g+'s)"/><rect x="72" y="'+(by+bh*0.32)+'" width="56" height="'+(bh*0.4)+'" rx="8" fill="#0d0d16" opacity=".68"/><text x="100" y="'+(by+bh*0.52)+'" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="700" fill="#fff">'+esc(p.brand.split(' ')[0].toUpperCase())+'</text><text x="100" y="'+(by+bh*0.66)+'" text-anchor="middle" font-family="Inter,sans-serif" font-size="7.5" fill="#c9cde8">'+(tall?'60ml':'30ml')+' • '+(p.cat==='nic-salt'?'SALT':'FREEBASE')+'</text>';
+ }
+ return '<svg viewBox="'+vb+'" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="'+esc(p.brand+' '+p.name)+'">'+defs+'<g'+tr+'>'+base+body+'</g></svg>';
+}
+var cart=[];
+try{var raw=read(CART_KEY);if(raw){var parsed=JSON.parse(raw);if(Array.isArray(parsed))cart=parsed.filter(function(l){return l&&bySlug(l.slug)&&l.qty>0;});}}catch(e){cart=[];}
+function saveCart(){store(CART_KEY,JSON.stringify(cart));}
+function cartQty(){return cart.reduce(function(a,l){return a+l.qty;},0);}
+function cartSum(){return cart.reduce(function(a,l){return a+l.qty*l.price;},0);}
+function renderBadge(){
+ var n=cartQty(),el=$('cartCount');
+ el.textContent=n>99?'99+':n;el.hidden=n===0;
+ if(n>0){el.classList.remove('pop');void el.offsetWidth;el.classList.add('pop');}
+ $('drawerCount').textContent='('+n+')';
+}
+function renderCart(){
+ var box=$('cartItems'),empty=$('cartEmpty'),foot=$('cartFoot');
+ if(!cart.length){box.innerHTML='';box.style.display='none';empty.classList.add('show');foot.style.display='none';renderBadge();return;}
+ empty.classList.remove('show');box.style.display='flex';foot.style.display='flex';
+ var html='';
+ cart.forEach(function(l,i){
+  var p=bySlug(l.slug);if(!p)return;
+  html+='<div class="cart-line"><div class="cart-thumb">'+artSVG(p,'c'+i,0)+'</div><div class="cart-info"><b>'+esc(p.brand+' '+p.name)+'</b><span class="nic">'+esc(l.nic)+'</span><div class="price">'+tk(l.price)+' × '+l.qty+' = '+tk(l.price*l.qty)+'</div></div><div class="cart-side"><button class="rm-btn" data-rm="'+esc(l.key)+'" aria-label="Remove item">🗑</button><div class="qty"><button data-dec="'+esc(l.key)+'" aria-label="Decrease quantity"'+(l.qty<=1?' disabled':'')+'>−</button><output>'+l.qty+'</output><button data-inc="'+esc(l.key)+'" aria-label="Increase quantity">+</button></div></div></div>';
+ });
+ box.innerHTML=html;
+ $('cartSubtotal').textContent=tk(cartSum());
+ renderBadge();
+}
+function addToCart(slug,nic,qty,openDrawer){
+ var p=bySlug(slug);if(!p||p.stock<=0){toast('This item is out of stock','warn');return;}
+ var key=slug+'|'+nic,found=null;
+ cart.forEach(function(l){if(l.key===key)found=l;});
+ if(found)found.qty=Math.min(99,found.qty+qty);else cart.push({key:key,slug:slug,nic:nic,qty:qty,price:p.price});
+ saveCart();renderCart();toast(p.brand+' '+p.name+' added to cart','success');
+ if(openDrawer)openCart();
+}
+function changeQty(key,d){cart.forEach(function(l){if(l.key===key)l.qty=Math.max(1,Math.min(99,l.qty+d));});saveCart();renderCart();}
+function removeLine(key){
+ var idx=-1;cart.forEach(function(l,i){if(l.key===key)idx=i;});if(idx<0)return;
+ var removed=cart.splice(idx,1)[0];saveCart();renderCart();
+ var p=bySlug(removed.slug);
+ toast((p?p.name:'Item')+' removed','warn',{label:'Undo',fn:function(){
+  var f=null;cart.forEach(function(l){if(l.key===removed.key)f=l;});
+  if(f)f.qty=Math.min(99,f.qty+removed.qty);else cart.splice(Math.min(idx,cart.length),0,removed);
+  saveCart();renderCart();
+ }});
+}
+function toast(msg,type,action){
+ var box=$('toasts');while(box.children.length>=3)box.removeChild(box.firstChild);
+ var t=document.createElement('div');t.className='toast '+(type||'info');
+ t.innerHTML='<span class="t-ico">'+(type==='success'?'✓':type==='warn'?'!':'i')+'</span><span>'+esc(msg)+'</span>';
+ var timer;function kill(){clearTimeout(timer);t.classList.add('out');setTimeout(function(){if(t.parentNode)t.parentNode.removeChild(t);},300);}
+ if(action){var b=document.createElement('button');b.className='t-act';b.textContent=action.label;b.addEventListener('click',function(){action.fn();kill();});t.appendChild(b);}
+ box.appendChild(t);timer=setTimeout(kill,action?5000:3200);
+ t.addEventListener('click',function(e){if(e.target.tagName!=='BUTTON')kill();});
+}
+function openCart(){renderCart();$('cartDrawer').classList.add('open');$('cartScrim').classList.add('show');lock();$('cartClose').focus();}
+function closeCart(){if(!$('cartDrawer').classList.contains('open'))return;$('cartDrawer').classList.remove('open');$('cartScrim').classList.remove('show');unlock();}
+function setMeta(attr,key,content){
+ var el=document.head.querySelector('meta['+attr+'="'+key+'"]');
+ if(!el){el=document.createElement('meta');el.setAttribute(attr,key);document.head.appendChild(el);}
+ el.setAttribute('content',content);
+}
+function setLink(rel,href,hreflang){
+ var sel='link[rel="'+rel+'"]'+(hreflang?'[hreflang="'+hreflang+'"]':'');
+ var el=document.head.querySelector(sel);
+ if(!el){el=document.createElement('link');el.setAttribute('rel',rel);if(hreflang)el.setAttribute('hreflang',hreflang);document.head.appendChild(el);}
+ el.setAttribute('href',href);
+}
+function injectSchema(obj){
+ var old=document.getElementById('product-schema');if(old)old.parentNode.removeChild(old);
+ var s=document.createElement('script');s.type='application/ld+json';s.id='product-schema';s.textContent=JSON.stringify(obj);document.head.appendChild(s);
+}
+function getSlug(){
+ var m=window.location.pathname.match(/\/product\/([^\/?#]+)/);
+ var s=m?m[1]:'';
+ if(!s){try{var q=new URLSearchParams(window.location.search);s=q.get('slug')||q.get('product')||'';}catch(e){}}
+ try{s=decodeURIComponent(s);}catch(e){}
+ return String(s).toLowerCase().replace(/\/+$/,'').trim();
+}
+var current=null,selectedNic='',qty=1,variant=0;
+function productReviews(p){
+ var i=PRODUCTS.indexOf(p);
+ return [REVIEWS[i%REVIEWS.length],REVIEWS[(i+1)%REVIEWS.length]];
+}
+function badgeHTML(p){
+ if(!p.badge)return '';
+ var m={best:['b-best','Bestseller'],'new':['b-new','New'],sale:['b-sale','Sale'],hot:['b-hot','Hot']};
+ var b=m[p.badge];return b?'<span class="badge '+b[0]+'">'+b[1]+'</span>':'';
+}
+function stockInfo(p){
+ if(p.stock<=0)return {cls:'out-stock',text:'Out of stock — notify me on WhatsApp'};
+ if(p.stock<=5)return {cls:'low-stock',text:'Low stock — only '+p.stock+' left'};
+ return {cls:'in-stock',text:'In stock — ready to ship today'};
+}
+function relCard(p,i){
+ var add=p.stock>0?'<button class="add-btn" data-add="'+p.slug+'">Add to Cart</button>':'<button class="add-btn" disabled>Out of Stock</button>';
+ return '<article class="card" style="--art-glow:hsla('+p.hue+',90%,55%,.22);animation-delay:'+(i*60)+'ms"><div class="card-art">'+artSVG(p,'r'+i,0)+'</div><div class="card-body"><span class="card-brand">'+esc(p.brand)+'</span><h3 class="card-name"><a href="/product/'+p.slug+'">'+esc(p.name)+'</a></h3><span class="card-rate">★ '+p.rating.toFixed(1)+' <span>('+p.reviews+')</span></span><div class="card-price"><b>'+tk(p.price)+'</b>'+(p.old?'<s>'+tk(p.old)+'</s>':'')+'</div>'+add+'</div></article>';
+}
+function renderNotFound(slug){
+ document.title='Product Not Found | cloudStr';
+ setMeta('name','robots','noindex, follow');
+ setMeta('name','description','The requested product could not be found. Browse authentic vape devices, pod kits and e-liquids at cloudStr Bangladesh.');
+ setLink('canonical',BASE+'/shop.html');
+ setLink('alternate',BASE+'/shop.html','en-BD');setLink('alternate',BASE+'/shop.html','x-default');
+ $('mobileBuy').classList.remove('show');
+ $('productRoot').innerHTML=
+ '<section class="p-hero"><div class="hero-bg" data-parallax="0.1"><div class="aurora a1"></div><div class="aurora a2"></div></div><div class="container"><div class="notfound"><div class="big">🔍</div><h1>We couldn\'t find that product</h1><p>'+(slug?'No product matches “'+esc(slug)+'”. It may have been renamed or sold out permanently.':'No product was specified.')+' Search our authentic catalog below, or message us on WhatsApp and we\'ll source it for you.</p><div class="nf-search"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#787d99" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="nfSearch" type="search" placeholder="Search Elf Bar, XROS, nic salt…" aria-label="Search products" autocomplete="off"></div><div class="nf-grid" id="nfGrid"></div><div style="margin-top:2rem;display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap"><a class="btn btn-p" href="/shop.html">Browse full catalog</a><a class="btn btn-wa" href="'+WA+'?text='+encodeURIComponent('Hi cloudStr! I am looking for: '+(slug||'a product'))+'" target="_blank" rel="noopener">💬 Ask on WhatsApp</a></div></div></div></section>';
+ renderNfGrid('');
+ var inp=$('nfSearch');
+ if(inp)inp.addEventListener('input',function(){renderNfGrid(this.value);});
+ observeReveals();
+}
+function renderNfGrid(q){
+ var query=String(q||'').trim().toLowerCase();
+ var list=PRODUCTS.filter(function(p){return !query||(p.name+' '+p.brand+' '+p.tags).toLowerCase().indexOf(query)>=0;}).slice(0,8);
+ var grid=$('nfGrid');if(!grid)return;
+ grid.innerHTML=list.length?list.map(relCard).join(''):'<p style="grid-column:1/-1;color:var(--mut);text-align:center">No matches. Try another keyword or browse the full catalog.</p>';
+}
+function renderProduct(p){
+ current=p;selectedNic=p.nics[0];qty=1;variant=0;
+ var url=BASE+'/product/'+p.slug;
+ var title=p.brand+' '+p.name+' Price in Bangladesh | cloudStr';
+ var desc='Buy '+p.brand+' '+p.name+' in Bangladesh for '+tk(p.price)+'. '+p.desc+' Cash on Delivery nationwide. 18+ only.';
+ document.title=title;
+ setMeta('name','description',desc.slice(0,300));
+ setMeta('name','robots','index, follow, max-image-preview:large, max-snippet:-1');
+ setLink('canonical',url);
+ setLink('alternate',url,'en-BD');setLink('alternate',url,'x-default');
+ setMeta('property','og:title',title);setMeta('property','og:description',desc.slice(0,200));setMeta('property','og:url',url);
+ setMeta('property','og:type','product');
+ setMeta('property','product:price:amount',String(p.price));setMeta('property','product:price:currency','BDT');
+ setMeta('name','twitter:title',title);setMeta('name','twitter:description',desc.slice(0,200));
+ var st=stockInfo(p),save=p.old?Math.round((1-p.price/p.old)*100):0;
+ var revs=productReviews(p);
+ var related=PRODUCTS.filter(function(x){return x.slug!==p.slug&&x.cat===p.cat;}).concat(PRODUCTS.filter(function(x){return x.slug!==p.slug&&x.cat!==p.cat;})).slice(0,4);
+ var specRows=[['Brand',p.brand],['Category',CAT_META[p.cat]?CAT_META[p.cat].label:p.cat],['SKU',p.slug.toUpperCase()],['Availability',p.stock>0?'In stock ('+p.stock+' units)':'Out of stock'],['Nicotine options',p.nics.join(', ')],['Warranty','DOA replacement within 24 hours']].concat(p.specs.map(function(s,i){var parts=s.split(' ');return [parts[0]==='5000'||parts[0]==='600'?'Puff count':(parts.length>1?parts.slice(1).join(' '):'Feature '+i),s];}));
+ var faqs=[
+  ['Is the '+p.brand+' '+p.name+' authentic?','Yes. Every unit ships with the brand\'s scratch-code authenticity label. Verify it yourself before opening — if it fails verification, you get a full refund.'],
+  ['How fast is delivery and is COD available?','Cash on Delivery is available in all 64 districts. Dhaka delivery takes 24–48 hours; outside Dhaka 2–4 working days. Orders before 6 PM dispatch same day.'],
+  ['What if the device is dead on arrival?','Report a dead-on-arrival device or wrong item within 24 hours of delivery for a free replacement. Opened liquids and disposables cannot be returned for hygiene reasons.']
+ ];
+ $('productRoot').innerHTML=
+ '<section class="p-hero" id="product"><div class="hero-bg" data-parallax="0.08"><div class="aurora a1"></div><div class="aurora a2"></div></div><div class="container">'+
+ '<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/shop.html">Shop</a><span class="sep">/</span><span class="cur">'+esc(p.brand+' '+p.name)+'</span></nav>'+
+ '<div class="product-grid">'+
+  '<div class="gallery reveal"><div class="stage" id="stage" style="--art-glow:hsla('+p.hue+',90%,55%,.28)">'+badgeHTML(p)+'<div class="stage-tools"><button id="shareBtn" aria-label="Share this product" title="Share">🔗</button></div><div id="mainArt">'+artSVG(p,'main',0)+'</div></div>'+
+  '<div class="thumbs" id="thumbs">'+[0,1,2].map(function(v){return '<button class="thumb'+(v===0?' on':'')+'" data-variant="'+v+'" aria-label="View '+(v===0?'front':v===1?'angle':'detail')+'">'+artSVG(p,'t'+v,v)+'</button>';}).join('')+'</div>'+
+  '<p class="gallery-note"><span class="dot"></span>Authenticity scratch code included • Discreet packaging</p></div>'+
+  '<div class="buybox reveal" style="--d:.1s" id="buybox"><span class="brand">'+esc(p.brand)+' • '+esc(CAT_META[p.cat]?CAT_META[p.cat].label:p.cat)+'</span><h1>'+esc(p.name)+'</h1>'+
+  '<div class="rate-row"><span class="stars" aria-hidden="true">'+stars(p.rating)+'</span><span class="num">'+p.rating.toFixed(1)+'</span><a href="#reviews" data-tab-link="reviews">'+p.reviews+' verified reviews</a></div>'+
+  '<div class="price-row"><b>'+tk(p.price)+'</b>'+(p.old?'<s>'+tk(p.old)+'</s><span class="save">Save '+save+'%</span>':'')+'</div>'+
+  '<p class="stock-line '+st.cls+'"><span class="dot"></span>'+st.text+'</p>'+
+  '<p class="desc">'+esc(p.desc)+'</p>'+
+  '<div class="field"><label>'+(p.nics[0]==='Kit only'?'Included':'Nicotine strength')+'</label><div class="nic-opts" id="nicOpts">'+p.nics.map(function(n,i){return '<button class="nic-opt'+(i===0?' on':'')+'" data-nic="'+esc(n)+'">'+esc(n)+'</button>';}).join('')+'</div></div>'+
+  '<div class="buy-row"><div class="qty"><button id="qtyDec" aria-label="Decrease quantity" disabled>−</button><output id="qtyVal">1</output><button id="qtyInc" aria-label="Increase quantity">+</button></div>'+
+  (p.stock>0?'<button class="btn btn-p" id="addBtn">Add to Cart — <span id="totalPrice">'+tk(p.price)+'</span></button>':'<button class="btn btn-p" disabled>Out of Stock</button>')+'</div>'+
+  '<a class="btn '+(p.stock>0?'btn-wa':'btn-o')+' wa-order" id="waOrder" href="'+WA+'?text='+encodeURIComponent(p.stock>0?('Hi cloudStr! I want to order: '+p.brand+' '+p.name+' ('+selectedNic+') ×1 — '+tk(p.price)+'. Cash on Delivery.'):('Hi cloudStr! Please notify me when '+p.brand+' '+p.name+' is back in stock.'))+'" target="_blank" rel="noopener">'+(p.stock>0?'💬 Order directly on WhatsApp':'💬 Notify me when available')+'</a>'+
+  '<ul class="trust-mini"><li><span class="ico" style="background:rgba(47,212,143,.14)">💵</span><span><b>Cash on Delivery</b> — pay the courier at your door, nationwide.</span></li><li><span class="ico" style="background:rgba(34,211,238,.14)">🛡️</span><span><b>Scan-verified authentic</b> — check the scratch code yourself.</span></li><li><span class="ico" style="background:rgba(139,92,246,.16)">⚡</span><span><b>Same-day dispatch</b> for orders placed before 6 PM.</span></li><li><span class="ico" style="background:rgba(255,61,154,.14)">🔁</span><span><b>24h DOA replacement</b> — dead on arrival gets replaced free.</span></li></ul>'+
+  '<div class="meta-grid"><div><span>SKU</span><b>'+esc(p.slug.toUpperCase())+'</b></div><div><span>Category</span><b>'+esc(CAT_META[p.cat]?CAT_META[p.cat].label:p.cat)+'</b></div><div><span>Delivery</span><b>Dhaka 24–48h • BD 2–4 days</b></div><div><span>Payment</span><b>COD • bKash • Nagad</b></div></div>'+
+ '</div></div></div></section>'+
+ '<section class="sec" id="details"><div class="container"><div class="tabs" role="tablist"><button class="tab on" data-tab="desc" role="tab" aria-selected="true">Description</button><button class="tab" data-tab="specs" role="tab" aria-selected="false">Specifications</button><button class="tab" data-tab="ship" role="tab" aria-selected="false">Shipping &amp; Returns</button><button class="tab" data-tab="reviews" role="tab" aria-selected="false">Reviews ('+p.reviews+')</button></div>'+
+ '<div class="panel on" id="panel-desc" role="tabpanel"><div class="prose"><p>'+esc(p.long)+'</p></div><ul class="feature-list">'+p.features.map(function(f){return '<li><span class="chk">✓</span><div><b>'+esc(f[0])+'</b><span>'+esc(f[1])+'</span></div></li>';}).join('')+'</ul></div>'+
+ '<div class="panel" id="panel-specs" role="tabpanel"><table class="spec-table"><tbody>'+specRows.map(function(r){return '<tr><th>'+esc(r[0])+'</th><td>'+esc(r[1])+'</td></tr>';}).join('')+'</tbody></table></div>'+
+ '<div class="panel" id="panel-ship" role="tabpanel"><div class="ship-grid"><div class="ship-card"><div class="em">🚚</div><b>Delivery across Bangladesh</b><p>Dhaka: 24–48 hours. Other districts: 2–4 working days. Orders before 6 PM dispatch the same day. Discreet, sealed packaging. <a href="/shipping.html">Shipping policy</a></p></div><div class="ship-card"><div class="em">💵</div><b>Cash on Delivery</b><p>Pay the courier when your order arrives. Every COD order is confirmed by phone or WhatsApp before dispatch. bKash and Nagad also accepted.</p></div><div class="ship-card"><div class="em">🔁</div><b>24-hour DOA replacement</b><p>Report a dead-on-arrival device or wrong item within 24 hours of delivery for a free replacement. <a href="/returns.html">Returns policy</a></p></div><div class="ship-card"><div class="em">🔞</div><b>Strictly 18+</b><p>Age may be verified with ID at delivery. Nicotine is an addictive chemical. Products are intended for adult smokers only.</p></div></div></div>'+
+ '<div class="panel" id="panel-reviews" role="tabpanel"><div class="rev-summary"><div><div class="rev-big">'+p.rating.toFixed(1)+'</div><div class="stars" aria-hidden="true">'+stars(p.rating)+'</div><div style="font-size:.78rem;color:var(--dim);margin-top:.3rem">'+p.reviews+' reviews</div></div><div class="rev-bars">'+[[5,82],[4,13],[3,3],[2,1],[1,1]].map(function(r){return '<div class="rev-bar"><span class="lbl">'+r[0]+'★</span><span class="track"><span class="fill" style="width:'+r[1]+'%"></span></span><span class="pct">'+r[1]+'%</span></div>';}).join('')+'</div></div><div class="rev-grid" id="reviews">'+revs.map(function(r,i){return '<article class="rev-card"><div class="stars" aria-label="'+r.rating+' out of 5 stars">'+stars(r.rating)+'</div><p>"'+esc(r.text)+'"</p><div class="rev-who"><span class="rev-ava" style="background:linear-gradient(135deg,'+(i?'#ff3d9a,#ffb547':'#22d3ee,#8b5cf6')+')">'+esc(r.name.split(' ').map(function(w){return w[0];}).join(''))+'</span><div><b>'+esc(r.name)+'</b><span>'+esc(r.city)+'</span></div><span class="verified">✓ Verified</span></div></article>';}).join('')+'</div></div>'+
+ '</div></section>'+
+ '<section class="sec" id="related"><div class="container"><div style="display:flex;align-items:flex-end;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;margin-bottom:2rem"><div><span class="kicker">Pairs well with</span><h2 class="h2">You may also like</h2></div><a class="btn btn-o btn-sm" href="/shop.html">Full catalog →</a></div><div class="rel-grid">'+related.map(relCard).join('')+'</div></div></section>'+
+ '<section class="sec" id="faq"><div class="container"><div style="text-align:center;margin-bottom:2rem"><span class="kicker" style="justify-content:center">Good to know</span><h2 class="h2">About this product</h2></div><div class="faq-wrap">'+faqs.map(function(f,i){return '<div class="faq-item reveal" style="--d:'+(i*0.06)+'s"><button class="faq-q" aria-expanded="false">'+esc(f[0])+'<span class="pm">+</span></button><div class="faq-a"><p>'+esc(f[1])+'</p></div></div>';}).join('')+'</div></div></section>'+
+ '<section class="sec" style="padding-top:0"><div class="container"><div class="cta-banner reveal"><div><h2>Questions about '+esc(p.name)+'?</h2><p>Message us — we reply in minutes, every day 10 AM–10 PM.</p></div><div class="cta-actions"><a class="btn btn-dark" href="'+WA+'?text='+encodeURIComponent('Hi cloudStr! I have a question about '+p.brand+' '+p.name+'.')+'" target="_blank" rel="noopener">💬 WhatsApp us</a><a class="btn btn-white" style="background:#fff;color:#0a0a12" href="tel:+8801870034368">📞 01870-034368</a></div></div></div></section>'+
+ '<noscript><div class="container" style="padding:2rem 0"><p style="color:var(--mut)">Enable JavaScript to select options and order, or message us directly on <a href="'+WA+'" style="color:var(--cyan)">WhatsApp: 01870-034368</a>.</p></div></noscript>';
+ $('mbName').textContent=p.brand+' '+p.name;
+ $('mbPrice').textContent=tk(p.price);
+ $('mbAdd').disabled=p.stock<=0;
+ $('mbAdd').textContent=p.stock>0?'Add to Cart':'Out of Stock';
+ bindProduct(p);
+ injectSchema({"@context":"https://schema.org","@graph":[
+  {"@type":"Product","@id":url+"#product","name":p.brand+' '+p.name,"description":p.desc,"sku":p.slug.toUpperCase(),"mpn":p.slug.toUpperCase(),"category":CAT_META[p.cat]?CAT_META[p.cat].label:p.cat,"image":[BASE+'/assets/cloudstr-og.png'],"brand":{"@type":"Brand","name":p.brand},"itemCondition":"https://schema.org/NewCondition","aggregateRating":{"@type":"AggregateRating","ratingValue":p.rating,"reviewCount":p.reviews,"bestRating":5,"worstRating":1},"review":revs.map(function(r){return {"@type":"Review","author":{"@type":"Person","name":r.name},"reviewRating":{"@type":"Rating","ratingValue":r.rating,"bestRating":5,"worstRating":1},"reviewBody":r.text};}),"additionalProperty":p.specs.map(function(s){return {"@type":"PropertyValue","name":"Specification","value":s};}),"offers":{"@type":"Offer","url":url,"price":p.price,"priceCurrency":"BDT","availability":p.stock>0?"https://schema.org/InStock":"https://schema.org/OutOfStock","itemCondition":"https://schema.org/NewCondition","seller":{"@id":BASE+"/#organization"},"areaServed":{"@type":"Country","name":"Bangladesh"}}},
+  {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":BASE+"/"},{"@type":"ListItem","position":2,"name":"Shop","item":BASE+"/shop.html"},{"@type":"ListItem","position":3,"name":p.brand+' '+p.name,"item":url}]},
+  {"@type":"FAQPage","mainEntity":faqs.map(function(f){return {"@type":"Question","name":f[0],"acceptedAnswer":{"@type":"Answer","text":f[1]}};})}
+ ]});
+ observeReveals();
+ setupBuyBar();
+}
+function bindProduct(p){
+ var thumbs=$('thumbs');
+ if(thumbs)thumbs.addEventListener('click',function(e){
+  var b=e.target.closest('[data-variant]');if(!b)return;
+  variant=parseInt(b.dataset.variant,10)||0;
+  $('mainArt').innerHTML=artSVG(p,'main',variant);
+  thumbs.querySelectorAll('.thumb').forEach(function(t){t.classList.toggle('on',parseInt(t.dataset.variant,10)===variant);});
+ });
+ var nicOpts=$('nicOpts');
+ if(nicOpts)nicOpts.addEventListener('click',function(e){
+  var b=e.target.closest('[data-nic]');if(!b)return;
+  selectedNic=b.dataset.nic;
+  nicOpts.querySelectorAll('.nic-opt').forEach(function(o){o.classList.toggle('on',o.dataset.nic===selectedNic);});
+  updateWaOrder(p);
+ });
+ var dec=$('qtyDec'),inc=$('qtyInc');
+ if(dec)dec.addEventListener('click',function(){qty=Math.max(1,qty-1);updateQty(p);});
+ if(inc)inc.addEventListener('click',function(){qty=Math.min(99,qty+1);updateQty(p);});
+ var add=$('addBtn');
+ if(add)add.addEventListener('click',function(){
+  addToCart(p.slug,selectedNic,qty,false);
+  add.classList.add('added');var old=add.innerHTML;add.innerHTML='✓ Added to Cart';
+  setTimeout(function(){add.classList.remove('added');updateQty(p);},1300);
+  openCart();
+ });
+ var share=$('shareBtn');
+ if(share)share.addEventListener('click',function(){
+  var url=BASE+'/product/'+p.slug;
+  if(navigator.share){navigator.share({title:p.brand+' '+p.name,url:url}).catch(function(){});}
+  else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(function(){toast('Product link copied','success');}).catch(function(){toast('Copy failed — long-press the address bar','warn');});}
+  else{toast('Share: '+url,'info');}
+ });
+ document.querySelectorAll('.tab').forEach(function(t){
+  t.addEventListener('click',function(){
+   document.querySelectorAll('.tab').forEach(function(x){x.classList.remove('on');x.setAttribute('aria-selected','false');});
+   document.querySelectorAll('.panel').forEach(function(x){x.classList.remove('on');});
+   t.classList.add('on');t.setAttribute('aria-selected','true');
+   var panel=$('panel-'+t.dataset.tab);if(panel)panel.classList.add('on');
+  });
+ });
+ document.querySelectorAll('[data-tab-link]').forEach(function(a){
+  a.addEventListener('click',function(){
+   var key=a.dataset.tabLink;
+   var tab=document.querySelector('.tab[data-tab="'+key+'"]');if(tab)tab.click();
+  });
+ });
+ document.querySelectorAll('.faq-item').forEach(function(item){
+  var q=item.querySelector('.faq-q'),a=item.querySelector('.faq-a');
+  q.addEventListener('click',function(){
+   var open=item.classList.contains('open');
+   document.querySelectorAll('.faq-item.open').forEach(function(o){o.classList.remove('open');o.querySelector('.faq-a').style.maxHeight='0';o.querySelector('.faq-q').setAttribute('aria-expanded','false');});
+   if(!open){item.classList.add('open');a.style.maxHeight=a.scrollHeight+'px';q.setAttribute('aria-expanded','true');}
+  });
+ });
+ updateQty(p);
+}
+function updateQty(p){
+ var v=$('qtyVal');if(v)v.textContent=qty;
+ var d=$('qtyDec');if(d)d.disabled=qty<=1;
+ var t=$('totalPrice');if(t)t.textContent=tk(p.price*qty);
+ $('mbPrice').textContent=tk(p.price*qty);
+ updateWaOrder(p);
+}
+function updateWaOrder(p){
+ var a=$('waOrder');if(!a)return;
+ var msg=p.stock>0?('Hi cloudStr! I want to order: '+p.brand+' '+p.name+' ('+selectedNic+') ×'+qty+' — '+tk(p.price*qty)+'. Cash on Delivery.'):('Hi cloudStr! Please notify me when '+p.brand+' '+p.name+' is back in stock.');
+ a.setAttribute('href',WA+'?text='+encodeURIComponent(msg));
+}
+var buyIO=null;
+function setupBuyBar(){
+ var bar=$('mobileBuy'),box=$('buybox');
+ if(!bar||!box)return;
+ if(buyIO)buyIO.disconnect();
+ if(!('IntersectionObserver' in window)){bar.classList.add('show');return;}
+ buyIO=new IntersectionObserver(function(entries){
+  entries.forEach(function(en){bar.classList.toggle('show',!en.isIntersecting);});
+ },{threshold:0});
+ buyIO.observe(box);
+}
+$('mbAdd').addEventListener('click',function(){
+ if(!current||current.stock<=0)return;
+ addToCart(current.slug,selectedNic,qty,true);
+});
+document.addEventListener('click',function(e){
+ var add=e.target.closest('[data-add]');
+ if(add){
+  var p=bySlug(add.dataset.add);if(!p)return;
+  addToCart(p.slug,p.nics[0],1,false);
+  add.classList.add('added');var old=add.innerHTML;add.innerHTML='✓ Added';
+  setTimeout(function(){add.classList.remove('added');add.innerHTML=old;},1200);
+ }
+});
+$('cartBtn').addEventListener('click',openCart);
+$('cartClose').addEventListener('click',closeCart);
+$('cartScrim').addEventListener('click',closeCart);
+$('cartItems').addEventListener('click',function(e){
+ var b=e.target.closest('button');if(!b)return;
+ if(b.dataset.inc)changeQty(b.dataset.inc,1);
+ else if(b.dataset.dec)changeQty(b.dataset.dec,-1);
+ else if(b.dataset.rm)removeLine(b.dataset.rm);
+});
+$('clearCart').addEventListener('click',function(){
+ if(!cart.length)return;
+ var snapshot=cart.slice();cart=[];saveCart();renderCart();
+ toast('Cart cleared','warn',{label:'Undo',fn:function(){
+  snapshot.forEach(function(s){var f=null;cart.forEach(function(l){if(l.key===s.key)f=l;});if(f)f.qty=Math.min(99,f.qty+s.qty);else cart.push(s);});
+  saveCart();renderCart();
+ }});
+});
+$('waCheckout').addEventListener('click',function(){
+ if(!cart.length){toast('Your cart is empty','info');return;}
+ var lines=['🛒 cloudStr Order:',''];
+ cart.forEach(function(l,i){var p=bySlug(l.slug);lines.push((i+1)+'. '+p.brand+' '+p.name+' ('+l.nic+') ×'+l.qty+' — '+tk(l.price*l.qty));});
+ lines.push('','Subtotal: '+tk(cartSum()),'Payment: Cash on Delivery','','Name:','Address:','Phone:');
+ window.open(WA+'?text='+encodeURIComponent(lines.join('\n')),'_blank','noopener');
+});
+$('checkoutBtn').addEventListener('click',function(e){if(!cart.length){e.preventDefault();toast('Your cart is empty','info');}});
+var menuOpen=false;
+function setMenu(open){
+ menuOpen=open;
+ $('mobileMenu').classList.toggle('open',open);
+ $('menuScrim').classList.toggle('show',open);
+ $('menuBtn').setAttribute('aria-expanded',open?'true':'false');
+ if(open)lock();else unlock();
+}
+$('menuBtn').addEventListener('click',function(){setMenu(!menuOpen);});
+$('menuScrim').addEventListener('click',function(){setMenu(false);});
+$('mobileMenu').addEventListener('click',function(e){if(e.target.closest('a'))setMenu(false);});
+document.addEventListener('keydown',function(e){
+ if(e.key!=='Escape')return;
+ if($('cartDrawer').classList.contains('open'))closeCart();
+ else if(menuOpen)setMenu(false);
+});
+var header=$('siteHeader');
+function onScroll(){header.classList.toggle('scrolled',window.scrollY>10);}
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+var navMap={};
+document.querySelectorAll('.nav-links a[href^="#"]').forEach(function(a){navMap[a.getAttribute('href').slice(1)]=a;});
+if('IntersectionObserver' in window){
+ var secIO=new IntersectionObserver(function(entries){
+  entries.forEach(function(en){
+   if(en.isIntersecting&&navMap[en.target.id]){
+    document.querySelectorAll('.nav-links a').forEach(function(a){a.classList.remove('active');});
+    navMap[en.target.id].classList.add('active');
+   }
+  });
+ },{rootMargin:'-40% 0px -55% 0px'});
+ ['details','reviews','faq'].forEach(function(id){var el=$(id);if(el)secIO.observe(el);});
+}
+var revIO=('IntersectionObserver' in window)?new IntersectionObserver(function(entries){
+ entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');revIO.unobserve(en.target);}});
+},{threshold:.12}):null;
+function observeReveals(){document.querySelectorAll('.reveal:not(.in)').forEach(function(el){if(revIO)revIO.observe(el);else el.classList.add('in');});}
+var reduceMotion=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var ticking=false;
+function parallax(){
+ var y=window.scrollY||0;
+ document.querySelectorAll('[data-parallax]').forEach(function(el){var s=parseFloat(el.dataset.parallax)||0;el.style.transform='translate3d(0,'+(y*s)+'px,0)';});
+ ticking=false;
+}
+if(!reduceMotion){window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(parallax);}},{passive:true});}
+window.addEventListener('resize',function(){
+ document.querySelectorAll('.faq-item.open .faq-a').forEach(function(a){a.style.maxHeight=a.scrollHeight+'px';});
+});
+var gate=$('ageGate');
+if(read('cloudstr_age_ok')!=='1'){gate.classList.add('show');lock();setTimeout(function(){$('ageYes').focus();},100);}
+$('ageYes').addEventListener('click',function(){store('cloudstr_age_ok','1');gate.classList.remove('show');unlock();toast('Welcome to cloudStr — happy shopping!','success');});
+$('ageNo').addEventListener('click',function(){window.location.replace('https://www.google.com');});
+$('year').textContent=new Date().getFullYear();
+var slug=getSlug();
+var found=slug?bySlug(slug):null;
+if(found)renderProduct(found);else renderNotFound(slug);
+renderCart();
+observeReveals();
+if(!reduceMotion)parallax();
+})();
+</script>
 </body>
 </html>
