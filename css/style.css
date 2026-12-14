@@ -1716,3 +1716,51 @@ button:before,button:after,.btn:before,.btn:after,.product-cta:before,.product-c
 .whatsapp-float,.wa-float,.floating-whatsapp{
  animation:none!important;
 }
+
+
+/* FEATURED / SHOP FILTERS — solid graphite controls, no neon accents */
+.chips .chip,
+.chips .chip:hover {
+  background: #171b20 !important;
+  background-image: none !important;
+  color: #cbd1d8 !important;
+  border: 1px solid #505a65 !important;
+  box-shadow: none !important;
+}
+.chips .chip.on,
+.chips .chip.on:hover {
+  background: #343b44 !important;
+  background-image: none !important;
+  color: #f1f3f5 !important;
+  -webkit-text-fill-color: #f1f3f5 !important;
+  border: 1px solid #89939e !important;
+  box-shadow: inset 0 1px rgba(255,255,255,.08) !important;
+}
+.qv-btn,
+.card-art .qv-btn,
+.qv-btn:hover,
+.card-art .qv-btn:hover {
+  background: #11151a !important;
+  background-image: none !important;
+  color: #e5e9ed !important;
+  -webkit-text-fill-color: #e5e9ed !important;
+  border: 1px solid #68727e !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+.card-art,
+.card-art:hover {
+  background: #171b20 !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+.card {
+  background: #14181d !important;
+  border-color: #4d5863 !important;
+  box-shadow: 0 8px 22px rgba(0,0,0,.48) !important;
+}
+.card:hover {
+  border-color: #929ca7 !important;
+  box-shadow: 0 10px 26px rgba(0,0,0,.62) !important;
+}
+#resultMeta b { color: #cbd2da !important; }
