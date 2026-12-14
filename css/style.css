@@ -1517,3 +1517,155 @@ input:focus, select:focus, textarea:focus {
     box-shadow: 0 5px 16px rgba(0,0,0,.58) !important;
   }
 }
+
+
+/* ================================================================
+   CLOUDSTR — BRUSHED STEEL / MONOCHROME REBUILD
+   Final override for every page using css/style.css.
+   No violet, cyan, blue, magenta, orange, or neon glow UI accents.
+   ================================================================ */
+:root{
+  color-scheme:dark;
+  --brand:#c5cbd2;--brand-hot:#f0f2f4;--brand-glow:#e4e8ed;
+  --brand-dark:#737d88;--brand-tint:rgba(195,203,212,.10);
+  --brand-glow-shadow:none;
+  --grad-brand:linear-gradient(135deg,#f4f5f6 0%,#aeb5be 48%,#59616b 100%);
+  --grad-brand-hover:linear-gradient(135deg,#fff 0%,#d8dde2 48%,#89929c 100%);
+  --on-brand:#090a0c;--bg:#090a0c;--bg-cream:#101216;
+  --surface:#15181d;--surface-2:#20252b;--glass:#15191e;
+  --glass-strong:#0d1014;--glass-border:rgba(190,198,207,.25);
+  --glass-border-hot:rgba(220,225,231,.62);--text:#e7e9ec;
+  --muted:#a6adb5;--muted-2:#7e8791;--border:rgba(190,198,207,.2);
+  --border-strong:rgba(190,198,207,.42);
+}
+html,body{background:#090a0c!important;color:#e7e9ec!important}
+body{
+ background:linear-gradient(180deg,#0d0f12 0%,#08090b 58%,#101317 100%)!important;
+}
+::selection{background:#c5cbd2!important;color:#090a0c!important}
+a{color:#d9dde2}
+p,.lede,.seo-lede,.muted,.product-specs{color:#a6adb5!important}
+h1,h2,h3,h4,h5,.product-name,.section-title{color:#e7e9ec!important}
+*{scrollbar-color:#737d88 #101216!important}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#dce0e5,#59636f)!important}
+:focus-visible{outline-color:#d0d5db!important}
+
+/* Remove every colored wash, aurora and gradient from the interface. */
+body:before,.hero:before,.hero:after,.hero-bg,.aurora,.glow-orb,
+.hero-glow,.ambient-glow,.gradient-orb{background-color:transparent!important;filter:none!important;box-shadow:none!important}
+.hero,.hero-section,.hero-banner,.hero-content-wrap{
+ background:linear-gradient(145deg,#14181d 0%,#0b0d10 58%,#171b20 100%)!important;
+}
+.hero-slide{background-color:#11151a!important;border:1px solid #5b6570!important;box-shadow:0 12px 30px rgba(0,0,0,.55)!important}
+.hero-slide:after{background:linear-gradient(90deg,rgba(5,7,9,.88),rgba(5,7,9,.35) 65%,transparent)!important}
+.hero-copy h1 em,.hero-title em,.grad-text,.gradient-text,.logo b,
+.logo>span:not(.logo-mark),.hero-eyebrow,.hero-index,.kicker,
+.section-kicker,.eyebrow,.section-label{
+ background:none!important;background-image:none!important;
+ -webkit-text-fill-color:#cbd1d8!important;color:#cbd1d8!important;
+ text-shadow:none!important;
+}
+.kicker:before,.section-strip:after,.section-heading:after{
+ background:linear-gradient(90deg,#e5e8ec,#68727e)!important;box-shadow:none!important
+}
+
+/* Header, announcement, logo and navigation */
+#siteHeader,.site-header,.nav-wrap,#siteHeader .nav-wrap{
+ background:rgba(10,12,15,.97)!important;border-color:#535d68!important;
+ box-shadow:0 8px 22px rgba(0,0,0,.55)!important;backdrop-filter:blur(12px)!important
+}
+.ann,.hotline-bar,.news-ticker{
+ background:linear-gradient(90deg,#171b20,#353c45,#171b20)!important;
+ color:#e8ebef!important;border-color:#59636e!important;box-shadow:none!important
+}
+.ann a,.hotline-bar a,.news-ticker a{color:#fff!important}
+.logo,.logo b,.logo-mark,.logo svg,.logo img{filter:grayscale(1)!important}
+.logo b{background:none!important;color:#e4e7eb!important;-webkit-text-fill-color:#e4e7eb!important}
+.nav-links a.active,.nav-links a:hover,.drawer-link:hover{color:#f1f3f5!important}
+.nav-links a.active:after{background:#c6cdd5!important}
+.icon-btn,.drawer-close,.hero-nav,.see-all,.menu-btn,.cart-btn{
+ background:linear-gradient(145deg,#252b32,#11151a)!important;color:#e6e9ed!important;
+ border:1px solid #65707c!important;box-shadow:inset 0 1px rgba(255,255,255,.1),0 4px 12px #0008!important
+}
+#cartCount,.count-badge{background:linear-gradient(145deg,#e8ebee,#929ca7)!important;color:#090a0c!important;box-shadow:none!important}
+
+/* Metallic buttons and controls */
+.btn-primary,.btn-p,.btn-primary:hover,.btn-p:hover,.hero-cta,
+.product-cta.in-stock,.shop-cta,.primary-button{
+ background:linear-gradient(145deg,#f0f2f4 0%,#b2bac3 48%,#626d79 100%)!important;
+ color:#090a0c!important;border:1px solid #e0e4e8!important;
+ box-shadow:inset 0 1px rgba(255,255,255,.8),0 5px 14px #0008!important
+}
+.btn-secondary,.btn-ghost,.btn-o,.btn-dark,.btn-white,.btn-wa,
+button.secondary,.product-cta{
+ background:linear-gradient(145deg,#252b32,#11151a)!important;color:#e5e9ed!important;
+ border:1px solid #66717d!important;box-shadow:inset 0 1px rgba(255,255,255,.08)!important
+}
+.btn:hover,.btn-primary:hover,.btn-p:hover,.product-cta:hover,.icon-btn:hover{
+ border-color:#eef1f4!important;filter:brightness(1.08)!important;
+ box-shadow:0 0 0 1px #c4ccd5,0 8px 18px #0009!important
+}
+.btn-wa,.whatsapp-button,.whatsapp-float,.wa-float,.floating-whatsapp{
+ background:linear-gradient(145deg,#e9ecef,#7f8995)!important;color:#090a0c!important;
+ border:1px solid #f0f2f4!important;box-shadow:0 5px 16px #0009!important
+}
+.btn-wa svg,.whatsapp-button svg,.whatsapp-float svg,.wa-float svg{filter:grayscale(1)!important}
+
+/* Cards, product grids, categories and filters */
+.product-card,.product-grid .product-card,.best-track .product-card,
+.category-card,.category-tile,.feature-card,.trust-card,.stat-card,
+.summary-card,.notice-box,.account-card,.checkout-card,.form-card,
+.filters,.empty-state,.payment-option,.search-box,.modal-box{
+ background:linear-gradient(145deg,#20252c 0%,#12161b 72%,#191e24 100%)!important;
+ color:#e5e8ec!important;border:1px solid #515c68!important;
+ box-shadow:inset 0 1px rgba(255,255,255,.055),0 9px 24px rgba(0,0,0,.48)!important;
+ border-radius:8px!important
+}
+.product-card:hover,.category-card:hover,.feature-card:hover{
+ border-color:#c5ccd4!important;box-shadow:0 10px 26px #000a!important;transform:translateY(-3px)
+}
+.product-media,.product-image,.category-image,.category-card img-wrap{
+ background:linear-gradient(145deg,#292f37,#11151a)!important;border-color:#48525e!important
+}
+.product-info{background:transparent!important}
+.product-price,.price,.current-price,.sale-price{color:#e0e4e8!important}
+.old-price,.compare-price,.product-old-price{color:#858e98!important}
+.rating,.stars,.product-rating{color:#cbd1d8!important}
+.badge,.badge-pill,.product-status,.product-tag,.sale-badge,.best-seller,
+.stock-badge,.discount-badge,.count-badge{
+ background:linear-gradient(145deg,#e3e6e9,#89939e)!important;color:#090a0c!important;
+ border:1px solid #d0d6dd!important;box-shadow:none!important
+}
+.stock-badge.in-stock,.in-stock,.success,.status-success{
+ background:#303840!important;color:#e1e5e9!important;border-color:#77828e!important
+}
+.out-of-stock,.status-error{background:#292d32!important;color:#c5cbd2!important;border-color:#737d88!important}
+.category-pill,.filter-chip,.filter-btn,.tab,.sort-select{
+ background:#171b20!important;color:#cbd1d8!important;border:1px solid #525d69!important;box-shadow:none!important
+}
+.category-pill.active,.filter-chip.active,.filter-btn.active,.tab.active{
+ background:linear-gradient(145deg,#e6e9ec,#89939f)!important;color:#090a0c!important;border-color:#e4e8ec!important
+}
+
+/* Forms, drawers, modals, admin and footer */
+input,select,textarea{
+ background:#101419!important;color:#e7e9ec!important;border:1px solid #626d79!important;
+ box-shadow:inset 0 2px 8px #0007!important
+}
+input::placeholder,textarea::placeholder{color:#7d8792!important}
+input:focus,select:focus,textarea:focus{outline:1px solid #cbd2da!important;box-shadow:0 0 0 3px #c5ccd51c!important}
+.site-footer,footer{
+ background:linear-gradient(180deg,#171b20,#090b0e)!important;color:#dfe3e8!important;
+ border-top:1px solid #66717d!important
+}
+.site-footer a,footer a{color:#bfc6ce!important}
+.category-drawer,.mobile-menu,.drawer,.admin-panel{
+ background:#11151a!important;color:#e5e8ec!important;border-color:#535e69!important
+}
+.drawer-link,.drawer-group-head,.mobile-menu a{color:#cbd1d8!important}
+.modal-scrim,.drawer-scrim,.search-overlay{background:rgba(0,0,0,.82)!important}
+svg[fill*="#22"],svg[fill*="#8b"],svg[fill*="#ff"],svg[stroke*="#22"],svg[stroke*="#8b"]{filter:grayscale(1)!important}
+@media(max-width:700px){
+ .site-header,.nav-wrap,#siteHeader .nav-wrap{background:rgba(9,11,14,.99)!important}
+ .product-card,.category-card{box-shadow:0 5px 16px #0009!important}
+}
