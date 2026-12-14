@@ -1196,3 +1196,93 @@ input[type="checkbox"], input[type="radio"], input[type="range"] { accent-color:
   .hero-slide img, .hero-cta { transition: none !important; }
   .reels-track { scroll-behavior: auto; }
 }
+
+
+/* ================================================================
+   cloudStr / HARD EDGE — Brutalist visual system
+   Visual-only layer: preserves existing markup, routes and behavior.
+   ================================================================ */
+:root{
+  --brand:#ff5a1f;--brand-hot:#f0440b;--brand-glow:#ff8a4c;
+  --brand-dark:#b82e08;--brand-tint:rgba(255,90,31,.14);
+  --grad-brand:#ff5a1f;--grad-brand-hover:#ff713d;
+  --on-brand:#111;--bg:#f2efe8;--bg-cream:#e7e2d8;
+  --surface:#fffdf8;--surface-2:#e8e3d9;
+  --glass:rgba(255,253,248,.94);--glass-strong:#fffdf8;
+  --glass-sheen:none;--glass-border:#171717;--glass-border-hot:#ff5a1f;
+  --glass-blur:none;--glass-shadow:6px 6px 0 #171717;
+  --text:#151515;--muted:#55514b;--muted-2:#77716a;
+  --border:#171717;--border-strong:#171717;
+  --font-display:"Space Grotesk","Arial Black",sans-serif;
+  --font-body:"Inter",Arial,sans-serif;
+}
+html,body{background:#f2efe8!important;color:#151515!important}
+body{background-image:none!important;letter-spacing:0!important}
+::selection{background:#ff5a1f;color:#111}
+a{color:inherit}
+*{scrollbar-color:#ff5a1f #e7e2d8}
+::-webkit-scrollbar-thumb{background:#ff5a1f;border-radius:0}
+.wrap,.container{max-width:1320px}
+h1,h2,h3,h4,h5,.section-strip h2{font-family:var(--font-display);font-weight:900!important;letter-spacing:-.065em!important;text-transform:uppercase}
+p,.lede{color:#55514b}
+.site-header,.nav-wrap,#siteHeader .nav-wrap{
+ background:#f2efe8!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+ border-bottom:3px solid #151515!important;box-shadow:none!important
+}
+.hotline-bar,.ann{background:#ff5a1f!important;color:#111!important;border:0!important;border-radius:0!important}
+.hotline-bar a,.ann a{color:#111!important;font-weight:900}
+.navbar,.nav{min-height:72px}
+.logo,.logo.logo-image{filter:none;text-shadow:none}
+.icon-btn,.drawer-close,.hero-nav,.see-all,.btn,.hero-cta,.btn-primary,.btn-ghost,.btn-secondary{
+ border-radius:0!important;box-shadow:3px 3px 0 #151515!important;backdrop-filter:none!important
+}
+.icon-btn{background:#fffdf8!important;color:#151515!important;border:2px solid #151515!important}
+.icon-btn:hover{background:#ff5a1f!important;color:#111!important;transform:translate(-1px,-1px)}
+.btn-primary,.btn-p,.product-cta.in-stock,.hero-cta{
+ background:#ff5a1f!important;color:#111!important;border:2px solid #151515!important;
+ border-radius:0!important;font-weight:900!important;text-transform:uppercase;letter-spacing:.04em;
+ box-shadow:4px 4px 0 #151515!important
+}
+.btn-primary:hover,.btn-p:hover,.product-cta.in-stock:hover,.hero-cta:hover{
+ background:#ff7a4b!important;transform:translate(2px,2px)!important;box-shadow:2px 2px 0 #151515!important
+}
+.btn-ghost,.btn-secondary,.btn-o{background:#fffdf8!important;color:#151515!important;border:2px solid #151515!important}
+.summary-card,.notice-box,.account-card,.checkout-card,.form-card,.filters,.empty-state,.trust-strip,.stat-card,.admin-panel,.payment-option,.search-box,.category-drawer{
+ background:#fffdf8!important;border:2px solid #151515!important;border-radius:0!important;
+ box-shadow:6px 6px 0 #151515!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important
+}
+.notice-box{border-left:8px solid #ff5a1f!important;color:#151515!important}
+.category-drawer{background:#f2efe8!important}
+.drawer-link,.drawer-group{border-radius:0!important}
+.drawer-link.active{background:#ff5a1f!important;color:#111!important;box-shadow:inset 6px 0 #151515!important}
+.hero-carousel{margin-top:0!important}
+.hero-slide{border:3px solid #151515!important;border-radius:0!important;box-shadow:8px 8px 0 #151515!important}
+.hero-slide::after{background:linear-gradient(90deg,rgba(0,0,0,.82),rgba(0,0,0,.28) 65%,transparent)!important}
+.hero-copy h1{font-weight:900!important;letter-spacing:-.075em!important;text-transform:uppercase!important}
+.hero-copy h1 em,.hero-eyebrow,.hero-index{color:#ff5a1f!important;text-shadow:none!important}
+.hero-cta{background:#ff5a1f!important;color:#111!important}
+.news-ticker{border:2px solid #151515!important;border-radius:0!important;background:#fffdf8!important;box-shadow:4px 4px 0 #151515!important;backdrop-filter:none!important}
+.news-ticker-label,.count-badge,.badge-pill,.product-status{border-radius:0!important;background:#ff5a1f!important;color:#111!important;box-shadow:none!important}
+.section-strip{border-bottom:3px solid #151515!important}
+.section-strip::after{height:6px!important;width:100px!important;background:#ff5a1f!important;box-shadow:none!important}
+.section-strip h2{color:#151515!important;font-weight:900!important}
+.product-card,.product-grid .product-card,.best-track .product-card{
+ background:#fffdf8!important;border:2px solid #151515!important;border-radius:0!important;
+ box-shadow:5px 5px 0 #151515!important;overflow:hidden
+}
+.product-card:hover,.product-card.card-in:hover{transform:translate(-2px,-2px)!important;box-shadow:8px 8px 0 #ff5a1f!important}
+.product-media,.product-grid .product-media,.best-track .product-media{background:#e7e2d8!important;border-bottom:2px solid #151515!important;border-radius:0!important}
+.product-info{background:#fffdf8!important}
+.product-name,.product-price{color:#151515!important;font-weight:900!important}
+.product-price{color:#e94713!important}
+.product-specs{border-top:1px solid #151515!important;border-bottom:1px solid #151515!important}
+input,select,textarea{background:#fffdf8!important;color:#151515!important;border:2px solid #151515!important;border-radius:0!important;box-shadow:2px 2px 0 #151515}
+input:focus,select:focus,textarea:focus{outline:3px solid #ff5a1f!important;outline-offset:2px}
+.site-footer{background:#151515!important;color:#f2efe8!important;border-top:6px solid #ff5a1f!important}
+.site-footer p,.site-footer a{color:#e8e3d9!important}
+@media(max-width:700px){
+ .hero-slide{border-width:2px!important;box-shadow:5px 5px 0 #151515!important}
+ .product-card,.product-grid .product-card,.best-track .product-card{box-shadow:3px 3px 0 #151515!important}
+ .wrap{width:min(100% - 24px,1320px)!important}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
