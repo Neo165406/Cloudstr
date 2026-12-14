@@ -1286,3 +1286,53 @@ input:focus,select:focus,textarea:focus{outline:3px solid #ff5a1f!important;outl
  .wrap{width:min(100% - 24px,1320px)!important}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+
+
+/* ================================================================
+   cloudStr — Black metallic glow override
+   Remove colored/purple glow effects; use restrained gunmetal/silver.
+   ================================================================ */
+:root {
+  --brand-glow: #c8cdd3;
+  --brand-glow-shadow: 0 0 18px rgba(190, 198, 208, .34);
+  --glass-border-hot: rgba(190, 198, 208, .58);
+}
+.logo > span:not(.logo-mark),
+.hero-copy h1 em,
+.hero-eyebrow,
+.hero-index,
+.drawer-link:hover,
+.drawer-group-head:hover,
+.drawer-group-body a:hover,
+.news-ticker-item:hover,
+.see-all:hover,
+.section-strip .see-all:hover,
+.modal-close:hover {
+  text-shadow: 0 0 10px rgba(190, 198, 208, .42) !important;
+}
+.icon-btn:hover,
+.hero-nav:hover,
+.hero-dot.is-active,
+.news-ticker,
+.news-ticker-label,
+.news-ticker-item .dot,
+.section-strip::after,
+.btn-ghost:hover,
+.btn-secondary:hover,
+.drawer-head h3::before,
+.product-card.card-in:hover {
+  box-shadow: 0 0 14px rgba(170, 180, 192, .38) !important;
+}
+.product-card:hover,
+.product-card.card-in:hover {
+  box-shadow: 0 0 0 1px rgba(190, 198, 208, .72),
+              0 0 24px rgba(110, 120, 134, .42),
+              5px 5px 0 #151515 !important;
+  border-color: #aeb5be !important;
+}
+.btn-primary:hover,
+.product-cta.in-stock:hover,
+.hero-cta:hover {
+  box-shadow: 0 0 18px rgba(175, 185, 198, .45),
+              4px 4px 0 #151515 !important;
+}
