@@ -7,10 +7,4 @@ Disallow: /account.html
 Disallow: /checkout.html
 Disallow: /cgi-bin/
 
-# Allow crawling of track-order but prevent indexing (as per your previous setup)
-User-agent: *
-Disallow: /track-order.html
-Noindex: /track-order.html
-
-# Point directly to your new dynamic sitemap
 Sitemap: https://cloudstr.vercel.app/sitemap.xml
