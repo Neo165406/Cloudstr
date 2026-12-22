@@ -7,8 +7,7 @@ module.exports = async function handler(req, res) {
       { url: '/', priority: '1.0', changefreq: 'daily' },
       { url: '/shop', priority: '0.9', changefreq: 'daily' },
       { url: '/about', priority: '0.6', changefreq: 'monthly' },
-      { url: '/contact', priority: '0.6', changefreq: 'monthly' },
-      { url: '/track-order', priority: '0.5', changefreq: 'weekly' }
+      { url: '/contact', priority: '0.6', changefreq: 'monthly' }
     ];
 
     const categoryPages = Object.values(CATEGORIES).map(cat => ({
@@ -17,7 +16,7 @@ module.exports = async function handler(req, res) {
       changefreq: 'daily'
     }));
 
-    // Individual product-detail URLs are intentionally excluded.
+    // Individual product-detail URLs and noindex utility pages are intentionally excluded.
     const allPages = [...staticPages, ...categoryPages];
 
     let xml = '<?xml version="1.0" encoding="UTF-8"?>\n';
